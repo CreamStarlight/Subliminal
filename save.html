@@ -29,7 +29,7 @@
 <body>
 
     <div class="screen" style="color: #00ff00;">
-        <p style="margin-left: 20px;" id="chapter">CHAPTER 0</p>
+        <p style="margin-left: 20px;" id="chapter">PROLOGUE</p>
         <p style="margin-left: 20px; display:none;" id="lchapter">LEGACY</p>
 
         <div class="centered text-left" style="display: flex; flex-direction: column; height: 85vh;">
@@ -38,18 +38,18 @@
             <div id="curfile" style="width: 100%; display: block;">
             <div class="textbox-transp" style="color:#00ff00; border-color:#00ff00;">
                 <div style="float: left;" id="save1">
-                    <p>Miru Novae - LV 1</p>
-                    <p>------------</p>
+                    <p>Miru Novae - LV 1, LVL 19</p>
+                    <p>Newtown - Miru's settlement</p>
                 </div>
                 <div style="float: right; text-align: right;">
                     <p>--:--</p>
-                    <p>36 / 56 <progress id="soulhealth" value="36" max="56" style="width: 100px;"></progress></p>
+                    <p>39 / 56 <progress id="soulhealth" value="39" max="56" style="width: 100px;"></progress></p>
                 </div>
             </div>
             <div class="textbox-transp" style="color:#00ff00; border-color:#00ff00;">
                 <div style="float: left;" id="save2">
                     <p>Riversi Cloudriano - LV 1</p>
-                    <p>------------</p>
+                    <p>Newtown - Miru's settlement</p>
                 </div>
                 <div style="float: right; text-align: right;">
                     <p>--:--</p>
@@ -123,22 +123,22 @@
             {
                 id: "chapter",
                 con: {
-                    [1]: "CHAPTER 0",
-                    [2]: "第0章"
+                    [1]: "PROLOGUE",
+                    [2]: "前传"
                 }
             },
             {
                 id: "save1",
                 con:{
-                    [1]: "<p>Miru Novae - LV 1</p><p>------------</p>",
-                    [2]: "<p>米露·新星 - LV 1</p><p>------------</p>"
+                    [1]: "<p>Miru Novae - LV 1, LVL 19</p><p>Newtown - Miru's settlement</p>",
+                    [2]: "<p>米露·新星 - LV 1，LVL 19</p><p>崭新小镇 — 米露的居所</p>"
                 }
             },
             {
                 id: "save2",
                 con:{
-                    [1]: "<p>Riversi Cloudriano - LV 1</p><p>------------</p>",
-                    [2]: "<p>里弗西·克劳德利亚诺 - LV 1</p><p>------------</p>"
+                    [1]: "<p>Riversi Cloudriano - LV 1</p><p>Newtown - Miru's settlement</p>",
+                    [2]: "<p>里弗西·克劳德利亚诺 - LV 1</p><p>崭新小镇 — 米露的居所</p>"
                 }
             },
             {
@@ -214,8 +214,8 @@
             {
                 id: "menu",
                 con:{
-                    [1]: "SURVEY HAS YET TO BEGIN.",
-                    [2]: "研究尚未开始。"
+                    [1]: "EARLY PHASE OF THE SURVEY.",
+                    [2]: "研究处于早期阶段。"
                 }
             },
             {
@@ -261,6 +261,9 @@
         function changeLang(){
             if(lang==1)lang=2;
             else lang=1;
+            transFlush();
+        }
+        function transFlush(){
             transtable.forEach(elem => {
                 document.getElementById(elem.id).innerHTML=elem.con[lang];
             });
@@ -307,6 +310,7 @@
             legacyTable[0].forEach(elem=>{
                 document.getElementById(elem).style.display="block";
             })
+            transFlush();
         }
         function o(){
 	        const e=document.getElementById("DESULTORYSIGNALS");
