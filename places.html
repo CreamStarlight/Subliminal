@@ -34,16 +34,37 @@
     </div>
 
     <div class="content" id="content">
-        <h1 class="centered">IMPORTANT PLACES</h1>
-        <div class="textbox-short interact" id="hmt"><span class="lw">LW · Newtown</span> · School</div>
-        <div class="pagehidden" id="hmtc">
+        <h1 class="centered">PLACEPEDIA</h1>
+
+        <div class="textbox-short interact" id="sch"><span class="lw">LW · Newtown</span> · School</div>
+        <div class="pagehidden" id="schc">
             <p>The place where students have classes, and also where the Grand Fountain is located at.</p>
             <p>The room which Grand Fountain is in is claimed to have a gas leak, and people first investigated. After some time, they decided to block off the area where the "gas leak" sits, but there is another way to get in there.</p>
             <p>As for the school as a place of education, due to some issues, the teachers are often absent. Guess at times Subliminal do lack people.</p>
             <br/>
             <p>1F: Classrooms 101, 102, Nurse's Office, Teacher's Office, and the Grand Fountain</p>
-            <p>2F: Cafeteria, art / computer science / music classrooms, unused classrooms, Utility Room</p>
+            <p>2F: Cafeteria, art / computer science / music classrooms, Clubroom, Utility Room</p>
         </div>
+
+        <div class="textbox-short interact" id="chu"><span class="lw">LW · Newtown</span> · Church</div>
+        <div class="pagehidden" id="chuc">
+            <p>The place where people have sermens. The sermens are held by Sarth.</p>
+            <p>Nothing very special about this place... might worth a visit though.</p>
+        </div>
+
+        <div class="textbox-short interact" id="apa"><span class="lw">LW · Newtown</span> · Apartment Buildings A &amp; B</div>
+        <div class="pagehidden" id="apac">
+            <p>The place where a majority of the people live in. A lot of us don't have enough money to set up or get a house on their own, so...</p>
+            <p>Fun fact: A dark fountain was once opened inside Apartment Building A.</p>
+        </div>
+        
+        <div class="textbox-short interact" id="wor"><span class="lw">LW · Newtown</span> · Workshop</div>
+        <div class="pagehidden" id="worc">
+            <p>The place people usually build stuff in. Features a lot of redstone stuff.</p>
+            <p>Seems like somebody also do smithing stuff in it... You might want to check that out? Something pretty rewarding might be lying there.</p>
+            <p>Be sure to be stealthy while you check out that room though...</p>
+        </div>
+
         <div class="textbox-short interact" id="cst"><span class="dw">DW · Grand Fount</span> · The Fortress</div>
         <div class="pagehidden" id="cstc">
             <p>Where the darkners live and where the Grand Fountain sits. Not much is currently known.</p>
@@ -69,10 +90,11 @@
     
     <script>
         var inter=[
-            'hmt',
+            'sch',
+            'apa',
+            'chu',
             'cst',
-            'hmt_z',
-            'cst_z'
+            'wor'
         ]
 
         function expansion(id){
@@ -88,6 +110,10 @@
 
         inter.forEach(slot=>{
             document.getElementById(slot).addEventListener("click",()=>expansion(slot));
+            if(document.getElementById(slot+'_z')){
+                document.getElementById(slot+'_z').addEventListener("click",()=>expansion(slot+'_z'));
+            }
+            
         })
     </script>
 
