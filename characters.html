@@ -37,6 +37,20 @@
         .darkner{
             color: #d8c4fe;
         }
+
+        .fav{
+            color: #ffffa0;
+        }
+        .loathe{
+            color:#ffa0a0;
+        }
+        .trauma{
+            color: #99bbcc;
+        }
+
+        .math{
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
     </style>
 </head>
 <body>
@@ -58,12 +72,23 @@
             <p>* Inaccuracies are bound to happen.</p>
             <p>* If you believe that there is a mistake, Miru's memory might be very messed up when she wrote that.</p>
         </div>
+        <div class="textbox-short interact" id="help">Page Instruction</div>
+        <div class="pagehidden" id="helpc">
+            <p>For each entry, its title will be: [SOUL TRAIT] [CHAR SHORT NAME].</p>
+            <p>For example, Will's entry title is: <span class="ju">❤</span> <span class="fav">Will</span>. This indicates that Will holds a Justice human soul.</p>
+            <p>Note: The soul moods of those who holds monster souls will not be reflected.</p>
+            <p>You may also notice that some people's name are colored. There are meanings behindeach color.</p>
+            <p><span class="fav">Light yellow</span> indicates that Miru likes this person very much, to the point she cares a lot for them and will defend them or fight alongside with her life on the stake.</p>
+            <p><span class="loathe">Light red</span> is the exact opposite of <span class="fav">light yellow</span>, meaning that Miru absolutely hates the person with names of this color.</p>
+            <p><span class="trauma">Pale light blue</span> means that Miru received too much trauma, physical or mental, from the person, and would like to avoid them whenever. In this case she likely can't muster too many words for said person's entry.</p>
+        </div>
+        <hr/>
         <div class="textbox-short interact" id="miru"><img src="img/miru_soulcracked.png"> Miru</div>
         <div class="pagehidden" id="miruc">
             <div class="textbox">
                 <p>* MIRU NOVAE - LV 1 AT 10 DF 14</p>
-                <p>* A girl who had just discovered a new world.</p>
-                <p>* The cracks on her soul seem to have been stabilized.</p>
+                <p>* The one girl who fainted from the chase due to extreme fatigue and health problems.</p>
+                <p>* Her soul seems a lot more damaged than before.</p>
             </div>
             <p>It's me!</p>
             <p>The town recently has concerning things happening around... I mean, the car accidents do lessen, but... First Gale got struck by a car, second Salem broke down, third a freaking BEAST attacked us and almost ruined half of the school!</p>
@@ -73,9 +98,27 @@
             <p>...Guess we need to be careful around her while she is in the Dark World.</p>
             <p>I need to take visits at the Dark World more... Darkners have built some kind of fortress there, and I'd like to have a few more friends? Maybe?</p>
             <p><i>Yes, I can grow attached to objects. Deal with it.</i></p>
+            <p>Also... Is Clover okay with that Darkner disc...?</p>
         </div>
 
-        <div class="textbox-short interact" id="will"><span class="ju">❤</span> Will</div>
+        <div class="textbox-short interact" id="riversi"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> <span class="fav">Riversi</span></div>
+        <div class="pagehidden" id="riversic">
+            <p>...</p>
+            <p>Ya know, you being very huggy sometimes annoys me.</p>
+            <p>Not that I'm opposed to it though. Keep it that way.</p>
+            <p>I wanna get annoyed by you more. It's been a long time since I last saw you, anyway.</p>
+            <p>...Aaand stop feeding the pigeons. <i>People are not gonna be pleased with our pigeon mafia-</i></p>
+        </div>
+
+        <div class="textbox-short interact" id="clover"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> <span class="fav">Clover</span></div>
+        <div class="pagehidden" id="cloverc">
+            <p>Clover, the rabbit girl with long ears! And apparently Sophia's adopted daughter.</p>
+            <p>One that cared about me and saved my life when I was dying from a bad fall, and one that hates rain and dirty objects. She's pretty kind and careful, but also a little fragile...</p>
+            <p>She knows much about the Dark World! When I first entered, she introduced it to me properly. But then, she also has her doubts about it... honestly it's reasonable, a world where objects come alive can feel both fantastically unreal and unnervingly real at the same time... But if it exists? It exists.</p>
+            <p>...If you are looking at this, please know that I'll try to keep you out of possible big troubles or fight alongside you whenever I'm present.</p>
+        </div>
+
+        <div class="textbox-short interact" id="will"><span class="ju">❤</span> <span class="fav">Will</span></div>
         <div class="pagehidden" id="willc">
             <p>Will. The one who played Minecraft with me under the name of "Cb"...</p>
             <p>I preserved a spot for him in my house after Riv's arrival. I predicted that, and turns out the prediction was very accurate.</p>
@@ -114,19 +157,20 @@
             <p style="opacity: 0.5;">(Some of Miru's memories about him have faded. Miru needs to familiarize with him more.)</p>
         </div>
 
-        <div class="textbox-short interact" id="novah"><span style="color: red;">(Quitted)</span> <del><span class="ki">❤</span> Novah</del></div>
+        <div class="textbox-short interact" id="novah"><span style="color: #808080;">(Quitted)</span> <del><span class="ki">❤</span> Novah</del></div>
         <div class="pagehidden" id="novahc">
             <p>His name's Novah, known as the one who cooks (literally) in our school.</p>
             <p>And he's the person who warned us about the "gas leak"... Wondering what'd happen if he saw what's inside the "gas leak".</p>
             <p>I haven't seen him recently. I wonder if he's doing well.</p>
         </div>
 
-        <div class="textbox-short interact" id="lixh"><span class="pr">❤</span> <span style="color:#ff8080">Lixh</span></div>
+        <div class="textbox-short interact" id="lixh"><span class="pr">❤</span> Lixh</div>
         <div class="pagehidden" id="lixhc">
             <p>Our local scientist, who had been extremely careless.</p>
             <p>He ran his car into me, and I was left untreated. I heard that he also ran over Gale and Clover.</p>
             <p>...</p>
-            <p style="color:#ff8080">I should have avoided being near him in the first place.</p>
+            <p>But then, he helped me with my stresses and Gizwald stuff... So...</p>
+            <p>...It's complicated.</p>
         </div>
 
         <div class="textbox-short interact" id="mikaz"><span class="dt">❤</span> Mikazuki</div>
@@ -149,6 +193,14 @@
             <p>And oh god he has one hell of a form in Dark World-</p>
         </div>
 
+        <div class="textbox-short interact" id="gizwald"><span class="pr">❤</span> <span class="trauma">Gizwald</span></div>
+        <div class="pagehidden" id="gizwaldc">
+            <p>...</p>
+            <p>. . .</p>
+            <p style="opacity:0.5;"><small>c-can we... skip this one...?</small></p>
+            <p style="opacity: 0.5;">(Miru is hurt by this person too much to want to write something up for him.)</p>
+        </div>
+
         <div class="textbox-short interact" id="sophia"><span style="color: red;">(MIA)</span> <span class="pt">❤</span> Sophia</div>
         <div class="pagehidden" id="sophiac">
             <p>Sophia Stone, our computer science teacher (I doubt she'll be able to teach me a lot though) and Clover's adoptive mom.</p>
@@ -156,23 +208,6 @@
             <p>And apparently she has her own place at the workshop. Blacksmith stuff? Woah there.</p>
             <p>I'd like to get to know her more... not until we find her though.</p>
             <p style="opacity: 0.5;">(Miru tried to recall more, however to no avail. Miru needs to familiarize with her more.)</p>
-        </div>
-
-        <div class="textbox-short interact" id="riversi"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Riversitian</div>
-        <div class="pagehidden" id="riversic">
-            <p>...</p>
-            <p>Ya know, you being very huggy sometimes annoys me.</p>
-            <p>Not that I'm opposed to it though. Keep it that way.</p>
-            <p>I wanna get annoyed by you more. It's been a long time since I last saw you, anyway.</p>
-            <p>...Aaand stop feeding the pigeons. <i>People are not gonna be pleased with our pigeon mafia-</i></p>
-        </div>
-
-        <div class="textbox-short interact" id="clover"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Clover</div>
-        <div class="pagehidden" id="cloverc">
-            <p>Clover, the rabbit girl with long ears! And apparently Sophia's adopted daughter.</p>
-            <p>One that cared about me and saved my life when I was dying from a bad fall, and one that hates rain and dirty objects. She's pretty kind and careful, but also a little fragile...</p>
-            <p>She knows much about the Dark World! When I first entered, she introduced it to me properly. But then, she also has her doubts about it... honestly it's reasonable, a world where objects come alive can feel both fantastically unreal and unnervingly real at the same time... But if it exists? It exists.</p>
-            <p>...If you are looking at this, please know that I'll try to keep you out of possible big troubles or fight alongside you whenever I'm present.</p>
         </div>
 
         <div class="textbox-short interact" id="gale"><span style="color: red;">(SWOON)</span> <span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Gale</div>
@@ -200,7 +235,14 @@
             <p>Helped me with smithing the key to the Dark World. Huge thanks!</p>
         </div>
 
-        <div class="textbox-short interact" id="rei"><span style="color: red;">(Quitted)</span> <del><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Rei</del></div>
+        <div class="textbox-short interact" id="salem"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Salem</div>
+        <div class="pagehidden" id="salemc">
+            <p>The cat guy who lived in the sewers, knows something about Dark World and seems to care about Clover...</p>
+            <p>Sometimes we purr together.</p>
+            <p>Also, he seemed to get very nervous once when we tried accessing to Sophia's blacksmithing lab once... Maybe I should ask about it at a later time.</p>
+        </div>
+
+        <div class="textbox-short interact" id="rei"><span style="color: #808080;">(Quitted)</span> <del><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Rei</del></div>
         <div class="pagehidden" id="reic">
             <p>A nice monster that I came across! I got along with her quite well.</p>
             <p>We once spent a whole night talking about things and chilling out.</p>
@@ -223,6 +265,21 @@
 
         <div class="textbox-short interact" id="jk"><span class="darkner">♡</span> J.K.</div>
         <div class="pagehidden" id="jkc">
+            <p>The one music disc that Clover carried, and the one that the <i>old man</i> tried eating...</p>
+            <p>I knew from Oracle that this disc is a Darkner... <i>I really hope they're fine...</i></p>
+            <p style="opacity: 0.5">(Miru has yet to met this Darkner.)</p>
+        </div>
+
+        <div class="textbox-short interact" id="oracle"><span class="darkner">♡</span> Oracle</div>
+        <div class="pagehidden" id="oraclec">
+            <p>The first Darkner that I really had conversations with... They saw me when I entered the Dark World trying to distract myself from <i>that goddamn chase and allat</i>...</p>
+            <p>They decided to just follow me making sure I was safe and let me explore the fortress on my own. I... seriously don't know what to feel about this. On one hand, I'm... really fine on my own. Some of the Darkners that I encountered midway were very aggressive, but I am strong enough to withstand their attacks and either fend off or talk them down, and they safeguarding me seemed excessive. But on the other hand... I'm really glad they actually got me to know more about this place and talked with me while I was down.</p>
+            <p>The Dark World... sure is more than a fantasy.</p>
+        </div>
+
+        <div class="textbox-short interact" id="thaumos"><span class="darkner">♡</span> Thaumos</div>
+        <div class="pagehidden" id="thaumosc">
+            <p>Oracle talked about them... And apparently they are... the prince of some sort?</p>
             <p style="opacity: 0.5">(Miru has yet to met this Darkner.)</p>
         </div>
 
@@ -230,8 +287,18 @@
         <div class="pagehidden" id="eggnogc">
             <p style="opacity: 0.5">(Miru has yet to met this Darkner.)</p>
         </div>
+
+        <div class="textbox-short interact" id="pigeons">Pigeon Mafia</div>
+        <div class="pagehidden" id="pigeonsc">
+            <p>The pigeons living near my house! ...People named them the Pigeon Mafia.</p>
+            <p>Seriously, I wouldn't object. They sit in people's car without permission, including mine. Still... pigeons cutey.</p>
+            <p>In fact, I have to take a few of them away from my house... Riv has been breeding the pigeons. I need to talk to her on that, or people might be very troubled.</p>
+            <p>Also, if you have heard of Criminell... Don't worry, he's living his great life inside the jail. ...And apparently he underwent mitosis and named the production a freaking integral.</p>
+            <p style="opacity:0.5;">(Cue other people looking at each others terrified after seeing <span class="math">∫∫(arcsin⁸(<i>x</i>)·3<i>x</i>³√(3<i>x</i>)·4<i>xy</i>)d<i>y</i>d<i>x</i></span>)</p>
+        </div>
     </div>
 
+    <!-- Chinese i18n VERY outdated (version 1012); needs fixing soon -->
     <div class="content" id="contentCN" style="display: none;">
         <h1 class="centered">角色</h1>
         <div class="cw">
@@ -243,7 +310,7 @@
         <div class="textbox-short interact" id="miru_z"><span class="pt">❤</span> 米露</div>
         <div class="pagehidden" id="miru_zc">
             <div class="textbox">
-                <p>* 米露·新星 - LV 1 攻击 9 防御 13</p>
+                <p>* 米露·新星 - LV 1 攻击 10 防御 14</p>
                 <p>* 作为一位已经有了自己的房子的姑娘，她看上去挺年轻的。</p>
                 <p>* 她的灵魂看上去状况不太好啊……</p>
             </div>
@@ -301,9 +368,10 @@
         <div class="pagehidden" id="eggnog_zc">
             <p>（米露还没跟这位暗之民碰面哦……）</p>
         </div>
-    </div>
+    </div> 
     <script>
         var inter=[
+            'help',
             'miru',
             'locke',
             'noah',
@@ -333,7 +401,10 @@
             'kate',
             'eva',
             'berry',
-            'sky'
+            'sky',
+            'april',
+            'oracle',
+            'pigeons'
         ]
 
         function expansion(id){
