@@ -13,25 +13,25 @@
             margin-bottom: 0px;
             line-height: 1.2;
         }
-        .dt{
+        .dt{ /* determination */
             color: rgb(255,0,0);
         }
-        .br{
+        .br{ /* bravery */
             color: rgb(252,166,0);
         }
-        .ju{
+        .ju{ /* justice */
             color: rgb(255,255,0);
         }
-        .ki{
+        .ki{ /* kindness */
             color: rgb(0,192,0);
         }
-        .pt{
+        .pt{ /* patience */
             color: rgb(66,252,255);
         }
-        .in{
+        .in{ /* integrity */
             color: rgb(0,60,255);
         }
-        .pr{
+        .pr{ /* perseverance */
             color: rgb(231,53,217);
         }
         .darkner{
@@ -51,6 +51,40 @@
         .math{
             font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
         }
+
+        .tag{
+            position: absolute; left: -6px; top: -16px;
+            text-shadow: 0px 1.5px black, 1.5px 1.5px black, 1.5px 0px black, 1.5px -1.5px black, 0px -1.5px black, -1.5px -1.5px black, -1.5px 0px black, -1.5px 1.5px black;
+            text-align: left;
+        }
+        div.red{
+            border-color: red;
+        }
+        span.red{
+            color:red;
+        }
+        div.red>.tag{
+            color:red;
+        }
+        div.gray{
+            border-color: #808080;
+        }
+        span.gray{
+            color:#808080;
+        }
+        div.gray>.tag{
+            color:#808080;
+        }
+
+        .white{
+            color: white;
+        }
+
+        .rep{
+            position: absolute; right: -8px; bottom: -16px;
+            text-shadow: 0px 1.5px black, 1.5px 1.5px black, 1.5px 0px black, 1.5px -1.5px black, 0px -1.5px black, -1.5px -1.5px black, -1.5px 0px black, -1.5px 1.5px black;
+            text-align: right;
+        }
     </style>
 </head>
 <body>
@@ -65,75 +99,91 @@
         <span id="pageTitle" inert><img src="img/starrystopicon.png" height="30"/> &times; <img id="logoEN" src="img/subliminallogo.png" height="24"><img id="logoCN" src="img/subliminalCHlogo.png" height="24" style="display: none;"></span>
     </div>
 
-    <div class="content" id="content">
+    <div class="content" id="content"> <!-- version 1207 z-->
         <h1 class="centered">CHARACTERS</h1>
         <div class="cw">
             <p>* A majority of this is written in Miru's POV, except for the check texts.</p>
             <p>* Inaccuracies are bound to happen.</p>
             <p>* If you believe that there is a mistake, Miru's memory might be very messed up when she wrote that.</p>
         </div>
-        <div class="textbox-short interact" id="help">Page Instruction</div>
+        <div class="textbox-short interact" id="help"><span class="tag">README</span>Page Instruction</div>
         <div class="pagehidden" id="helpc">
             <p>For each entry, its title will be: [SOUL TRAIT] [CHAR SHORT NAME].</p>
             <p>For example, Will's entry title is: <span class="ju">❤</span> <span class="fav">Will</span>. This indicates that Will holds a Justice human soul.</p>
-            <p>Note: The soul moods of those who holds monster souls will not be reflected.</p>
-            <p>You may also notice that some people's name are colored. There are meanings behindeach color.</p>
+            <p><small>Note: The soul moods of those who holds monster souls will not be reflected.</small></p>
+            <br/>
+            <p>You may also notice that there is a number at the bottom right of each entry, and some of them are colored. It's Miru's reputation towards the person, and each unique color acts as an indicator.</p>
             <p><span class="fav">Light yellow</span> indicates that Miru likes this person very much, to the point she cares a lot for them and will defend them or fight alongside with her life on the stake.</p>
-            <p><span class="loathe">Light red</span> is the exact opposite of <span class="fav">light yellow</span>, meaning that Miru absolutely hates the person with names of this color.</p>
+            <p><span class="loathe">Light red</span> is the exact opposite of <span class="fav">light yellow</span>, meaning that Miru really hates the person. <span class="red">Red</span> is a worse version of it, basically meaning an "on-sight kill" or "actively seeking for their head".</p>
             <p><span class="trauma">Pale light blue</span> means that Miru received too much trauma, physical or mental, from the person, and would like to avoid them whenever. In this case she likely can't muster too many words for said person's entry.</p>
+            <p><span class="gray">Gray</span> means either Miru doesn't really like this person much, or that she knows too little of the person to form a proper opinion on them.</p>
         </div>
         <hr/>
-        <div class="textbox-short interact" id="miru"><img src="img/miru_soulcracked.png"> Miru</div>
+        <div class="textbox-short interact" id="miru"><img src="img/miru_soulcracked.png"> Miru<span class="rep white">65</span></div>
         <div class="pagehidden" id="miruc">
             <div class="textbox">
-                <p>* MIRU NOVAE - LV 1 AT 10 DF 14</p>
-                <p>* The one girl who fainted from the chase due to extreme fatigue and health problems.</p>
-                <p>* Her soul seems a lot more damaged than before.</p>
+                <p>* MIRU NOVAE - LV 1 LVL 20 AT 10 DF 27</p>
+                <p>* It's you. With cracks your soul still glows gently.</p>
+                <p>* You don't really tire out from managing a garden of 150m<sup>2</sup>.</p>
             </div>
             <p>It's me!</p>
-            <p>The town recently has concerning things happening around... I mean, the car accidents do lessen, but... First Gale got struck by a car, second Salem broke down, third a freaking BEAST attacked us and almost ruined half of the school!</p>
-            <p>Okay, I didn't witness the third directly, but Gizwald warned me about it. We should be prepared for if this happens a second time.</p>
-            <p>Also, I finally got the chance of accessing the weird "gas leak". Turned out said "gas leak" is actually a whole different world... It's astonishing that the world exists this way - it's as if we are in a world where objects are vivid.</p>
-            <p>Of course, a chaos broke out there. It seems Kate has something that possesses her while she is in the Dark World. Well, that wasn't a very pleasant experience. We need to find a way to help her, but not now: I got a really bad chest ache being struck, and I witnessed her crushing three of us like NOTHING.</p>
-            <p>...Guess we need to be careful around her while she is in the Dark World.</p>
-            <p>I need to take visits at the Dark World more... Darkners have built some kind of fortress there, and I'd like to have a few more friends? Maybe?</p>
-            <p><i>Yes, I can grow attached to objects. Deal with it.</i></p>
-            <p>Also... Is Clover okay with that Darkner disc...?</p>
+            <p>Nothing particularly interesting has happened recently. There do are some notable things though.</p>
+            <p>I think I heard from another person that the old man <i style="opacity:0.5;">(Gizwald. Similarly hereinafter)</i> went out of the town due to an external lawsuit thing. If it was about him giving me physical hell for stopping him from getting a music disc Darkner, then it'd be reasonable holding the lawsuit <i>here</i>. I'm not sure what he has gotten into in another place...</p>
+            <p>And then, as the old man disappeared, the apple girl April also did. For this I really have no idea what happened, but at least I don't have to remove the apple paintings from buildings anymore...</p>
+            <p>Those aside, things has gone well! I'd met a ghost recently, and while they might look scary, they're actually very kind to things. I genuinely don't understand why other people think they're some sort of abomination.</p>
+            <p>I'd also taken a few more visits at the Dark World, and knew more about it. Thesis, a mage, requested me to take him to our place for a look, and so I brought him out as a magical book. I left him in the library book return after a few trips around... I assume people have also carried him around for a bit. Mm, maybe I should get him back into the Dark World?</p>
+            <p>Our pigeon mafia stayed stable. Professional CarCrash 3000 still occasionally steal cars, but he's no longer driving around causing chaos. Maybe I should rename him "Professional CarOccupy 3000"?</p>
         </div>
 
-        <div class="textbox-short interact" id="riversi"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> <span class="fav">Riversi</span></div>
+        <div class="textbox-short interact" id="riversi"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Riversi<span class="rep fav">101</span></div>
         <div class="pagehidden" id="riversic">
+            <div class="textbox">
+                <p>* RIVERSI CLOUDTRIANO - LV 1 LVL 1 AT 16 DF 12</p>
+                <p>* The one goat girl with dark magic.</p>
+                <p>* You missed her for a long time.</p>
+            </div>
             <p>...</p>
             <p>Ya know, you being very huggy sometimes annoys me.</p>
             <p>Not that I'm opposed to it though. Keep it that way.</p>
-            <p>I wanna get annoyed by you more. It's been a long time since I last saw you, anyway.</p>
+            <p>I wanna get annoyed by you more. It's been a long time since I last saw you back in the world we originally were in, anyway.</p>
             <p>...Aaand stop feeding the pigeons. <i>People are not gonna be pleased with our pigeon mafia-</i></p>
         </div>
 
-        <div class="textbox-short interact" id="clover"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> <span class="fav">Clover</span></div>
+        <div class="textbox-short interact gray" id="clover"><span class="tag">HIBERNATE</span> <span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Clover<span class="rep fav">100</span></div>
         <div class="pagehidden" id="cloverc">
+            <div class="textbox">
+                <p>* CLOVER the BUNNY - LV 1 LVL 20 AT 9 DF 24</p>
+                <p>* Long-eared girl trying to be polite, yet sometimes fails due to short temper.</p>
+                <p>* Let's not disturb her of her long-needed rest.</p>
+            </div>
             <p>Clover, the rabbit girl with long ears! And apparently Sophia's adopted daughter.</p>
             <p>One that cared about me and saved my life when I was dying from a bad fall, and one that hates rain and dirty objects. She's pretty kind and careful, but also a little fragile...</p>
             <p>She knows much about the Dark World! When I first entered, she introduced it to me properly. But then, she also has her doubts about it... honestly it's reasonable, a world where objects come alive can feel both fantastically unreal and unnervingly real at the same time... But if it exists? It exists.</p>
             <p>...If you are looking at this, please know that I'll try to keep you out of possible big troubles or fight alongside you whenever I'm present.</p>
+            <p style="opacity: 0.5;">(Miru seemed confused about her disappearance, and went to check out her apartment. ...The bunny girl was hibernating on her bed, with a book on her face. Miru decided to politely back away.)</p>
         </div>
 
-        <div class="textbox-short interact" id="will"><span class="ju">❤</span> <span class="fav">Will</span></div>
+        <div class="textbox-short interact" id="will"><span class="ju">❤</span> Will<span class="rep fav">89</span></div>
         <div class="pagehidden" id="willc">
+            <div class="textbox">
+                <p>* WILL - LV 1 LVL 1 AT 14 DF 13</p>
+                <p>* Once a vivid rose from an experiment, rendered monochrome abandoned.</p>
+                <p>* Doesn't seem to be bound by this world's boundaries.</p>
+            </div>
             <p>Will. The one who played Minecraft with me under the name of "Cb"...</p>
             <p>I preserved a spot for him in my house after Riv's arrival. I predicted that, and turns out the prediction was very accurate.</p>
             <p>He's very nice to people around, which is pretty nice! His monochrome appearance makes me want to paint him with colors though.</p>
             <p>Also, he seems to be doing okay!</p>
         </div>
 
-        <div class="textbox-short interact" id="locke"><span class="dt">❤</span> Locke</div>
+        <div class="textbox-short interact" id="locke"><span class="dt">❤</span> Locke<span class="rep gray">??</span></div>
         <div class="pagehidden" id="lockec">
             <p>Locke.</p>
             <p>...Sounds like a pioneer of Dark World exploration.</p>
             <p style="opacity: 0.5;">(Miru tried to recall more, however to no avail. Miru needs to familiarize with him more.)</p>
         </div>
 
-        <div class="textbox-short interact" id="terry"><span style="color: red;">(MIA)</span> <span class="ju">❤</span> Terry</div>
+        <div class="textbox-short interact red" id="terry"><span class="red tag">404</span> <span class="ju">❤</span> Terry <span class="rep white">44</span></div>
         <div class="pagehidden" id="terryc">
             <p>The one who manages a whole post office, and the one investigator we have, whose notes keep getting stolen.</p>
             <p>Obviously, he knows about the Dark World. He's the one who first went into the "gas leak" to investigate.</p>
@@ -141,7 +191,7 @@
             <p style="opacity: 0.5;">(Some of Miru's memories about him have faded. Miru needs to familiarize with him more.)</p>
         </div>
         
-        <div class="textbox-short interact" id="noah"><span class="br">❤</span> Noah</div>
+        <div class="textbox-short interact" id="noah"><span class="br">❤</span> Noah<span class="rep white">51</span></div>
         <div class="pagehidden" id="noahc">
             <p>It's Noah.</p>
             <p>He may seem a bit timid - which, actually is a fact, but he is trying to learn.</p>
@@ -149,23 +199,20 @@
             <p style="opacity: 0.5;">(Miru tried to recall more, however to no avail. Miru needs to familiarize with him more.)</p>
         </div>
 
-        <div class="textbox-short interact" id="blaze"><span class="dt">❤</span> Blaze</div>
+        <div class="textbox-short interact" id="blaze"><span class="dt">❤</span> Blaze<span class="rep white">53</span></div>
         <div class="pagehidden" id="blazec">
             <p>Quite an enthusiastic kid! His name's Blaze. Blaze Dreamer.</p>
             <p>Used to be homeless, I lent him my place for a few days. Now he lives in an apartment.</p>
-            <p>...I haven't seen him recently though. (Or did he change his outfit?)</p>
-            <p style="opacity: 0.5;">(Some of Miru's memories about him have faded. Miru needs to familiarize with him more.)</p>
+            <p>His outfit has changed, and apparently he's a... music teacher? Not gonna lie, he does have a lot of musical talent...</p>
         </div>
 
-        <div class="textbox-short interact" id="novah"><span style="color: #808080;">(Quitted)</span> <del><span class="ki">❤</span> Novah</del></div>
-        <div class="pagehidden" id="novahc">
-            <p>His name's Novah, known as the one who cooks (literally) in our school.</p>
-            <p>And he's the person who warned us about the "gas leak"... Wondering what'd happen if he saw what's inside the "gas leak".</p>
-            <p>I haven't seen him recently. I wonder if he's doing well.</p>
-        </div>
-
-        <div class="textbox-short interact" id="lixh"><span class="pr">❤</span> Lixh</div>
+        <div class="textbox-short interact" id="lixh"><span class="pr">❤</span> Lixh<span class="rep gray">18</span></div>
         <div class="pagehidden" id="lixhc">
+            <div class="textbox">
+                <p>* LIXH the DOCTOR - LV 20 LVL 1 AT 35 DF 22</p>
+                <p>* Reckless in the past, but then you saw him saving you from your self-harming attempt.</p>
+                <p>* Maybe even the worst person could have a change of heart...?</p>
+            </div>
             <p>Our local scientist, who had been extremely careless.</p>
             <p>He ran his car into me, and I was left untreated. I heard that he also ran over Gale and Clover.</p>
             <p>...</p>
@@ -173,35 +220,54 @@
             <p>...It's complicated.</p>
         </div>
 
-        <div class="textbox-short interact" id="mikaz"><span class="dt">❤</span> Mikazuki</div>
+        <div class="textbox-short interact" id="mikaz"><span class="dt">❤</span> Mikazuki<span class="rep gray">??</span></div>
         <div class="pagehidden" id="mikazc">
             <p>...?</p>
             <p style="opacity: 0.5;">(Miru has seen too little of this person to form an opinion on him.)</p>
         </div>
 
-        <div class="textbox-short interact" id="dally"><span class="ju">❤</span> Dally</div>
+        <div class="textbox-short interact" id="dally"><span class="ju">❤</span> Dally<span class="rep white">45</span></div>
         <div class="pagehidden" id="dallyc">
             <p>Seems like a photographer, and their name is Dally!</p>
             <p>Yea, I let them take a photo of me. Wondering how I looked in that photo.</p>
             <p style="opacity: 0.5;">(Miru tried to recall more, however to no avail. Miru needs to familiarize with them more.)</p>
         </div>
 
-        <div class="textbox-short interact" id="wilder"><span class="br">❤</span> Wilder</div>
+        <div class="textbox-short interact" id="april"><span class="ki">❤</span> April<span class="rep white">31</span></div>
+        <div class="pagehidden" id="aprilc">
+            <p>The local apple girl who ganged up with the local old man and the bird... who keeps causing things, paint apples on buildings, and stuff.</p>
+            <p>Saying she's troublesome would be an understatement at best. Once their gang took over the museum, and when I walked in (unbeknownst, really), I got banged all over my face by the old man's confetti popper, and I saw painted apples all over the walls. (Fortunately none of the artifacts and paintings were harmed.)</p>
+            <p>I haven't seen her recently...</p>
+        </div>
+
+        <div class="textbox-short interact" id="wilder"><span class="br">❤</span> Wilder<span class="rep white">68</span></div>
         <div class="pagehidden" id="wilderc">
+            <div class="textbox">
+                <p>* WILDER THOMPSON - LV 20 LVL 20 AT 59 DF 40</p>
+                <p>* The local police officer, often in a dark outfit.</p>
+                <p>* Ominous as his appearance is, he can be very caring.</p>
+            </div>
             <p>Wilder Thompson, the local police officer.</p>
             <p>He seems quite scary with the maroon clothing and black appearance... But if you look at him more, you'll realize that he's actually a serious and righteous person. He'd dealt with a few cases, including the one regarding Wally's... second persona.</p>
             <p>And oh god he has one hell of a form in Dark World-</p>
         </div>
 
-        <div class="textbox-short interact" id="gizwald"><span class="pr">❤</span> <span class="trauma">Gizwald</span></div>
+        <div class="textbox-short interact red" id="gizwald"><span class="tag">404</span> <span class="pr">❤</span> Gizwald<span class="rep trauma">-8</span></div>
         <div class="pagehidden" id="gizwaldc">
+            <div class="textbox">
+                <p>* GIZWALD - LV 1 LVL 1 AT <del>1</del> <span style="color: red;">72</span> DF 1</p>
+                <p>* At most times he's very silly - one could even call him stupid.</p>
+                <p>* ...However, your heart couldn't let go of when he became insanely persistent with getting the music disc in Clover's hand.</p>
+            </div>
             <p>...</p>
-            <p>. . .</p>
-            <p style="opacity:0.5;"><small>c-can we... skip this one...?</small></p>
-            <p style="opacity: 0.5;">(Miru is hurt by this person too much to want to write something up for him.)</p>
+            <p>The one old man in our town.</p>
+            <p>Silly as he is, he can be a <i>fuckin'</i> havoc causer for me...</p>
+            <p style="opacity: 0.5;">(The memory of being bumped aside by thrice and run over once by Gizwald's wheelchair arose. Evident from Miru's sudden body seizure she does not like it, and this sentence is likely an understatement.)</p>
+            <p>I have been trying not to freak out everytime I see him, but then he suddenly disappeared recently.</p>
+            <p>...Maybe I should be worried about something else.</p>
         </div>
 
-        <div class="textbox-short interact" id="sophia"><span style="color: red;">(MIA)</span> <span class="pt">❤</span> Sophia</div>
+        <div class="textbox-short interact red" id="sophia"><span class="tag">404</span> <span class="pt">❤</span> Sophia<span class="rep white">55</span></div>
         <div class="pagehidden" id="sophiac">
             <p>Sophia Stone, our computer science teacher (I doubt she'll be able to teach me a lot though) and Clover's adoptive mom.</p>
             <p>To be completely honest, I haven't seen her much, and nor have I once attended to her classes... But then, she's gone missing and Clover's worried about her.</p>
@@ -210,7 +276,7 @@
             <p style="opacity: 0.5;">(Miru tried to recall more, however to no avail. Miru needs to familiarize with her more.)</p>
         </div>
 
-        <div class="textbox-short interact" id="gale"><span style="color: red;">(SWOON)</span> <span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Gale</div>
+        <div class="textbox-short interact red" id="gale"><span class="tag">FAINTED</span> <span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Gale <span class="rep white">61</span></div>
         <div class="pagehidden" id="galec">
             <p>I met this person - um, monster - while I was taking pictures around the Hometown.</p>
             <p>They own a whole cafe! It'd been running, but... wait, they were run over by Lixh.</p>
@@ -218,7 +284,7 @@
             <p>I... wish the best for them.</p>
         </div>
 
-        <div class="textbox-short interact" id="zogko"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Zogko</div>
+        <div class="textbox-short interact red" id="zogko"><span class="tag">404</span><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Zogko<span class="rep white">62</span></div>
         <div class="pagehidden" id="zogkoc">
             <p>A big pile of goop leaking orange fluid around, with their name as Zogko... I hope I spelt that right.</p>
             <p>They're a local innkeeper, and also somebody with political powers. I've seen him revoking Lixh's driving license. Good job on that.</p>
@@ -226,7 +292,7 @@
             <p>I haven't seen him recently... I remember seeing him missing in action? My memory might be screwed...</p>
         </div>
 
-        <div class="textbox-short interact" id="echo"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Echo</div>
+        <div class="textbox-short interact" id="echo"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Echo<span class="rep white">59</span></div>
         <div class="pagehidden" id="echoc">
             <p>The local moth police officer we've got.</p>
             <p>He's quite responsible as a police officer, to be honest. He's dealt with a few cases already... including the one with a pigeon?</p>
@@ -235,66 +301,84 @@
             <p>Helped me with smithing the key to the Dark World. Huge thanks!</p>
         </div>
 
-        <div class="textbox-short interact" id="salem"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Salem</div>
+        <div class="textbox-short interact" id="salem"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Salem<span class="rep white">59</span></div>
         <div class="pagehidden" id="salemc">
             <p>The cat guy who lived in the sewers, knows something about Dark World and seems to care about Clover...</p>
             <p>Sometimes we purr together.</p>
-            <p>Also, he seemed to get very nervous once when we tried accessing to Sophia's blacksmithing lab once... Maybe I should ask about it at a later time.</p>
+            <p>While he's usually very casual, he can easily gets nervous over concerning things or scary creatures, and once to the point I had to chase him down thrice and call on others to put him down and calm him.</p>
+            <p style="opacity: 0.5;">I heard that he came from the sewers. I wonder how he managed not to smell like the sewers.</p>
         </div>
 
-        <div class="textbox-short interact" id="rei"><span style="color: #808080;">(Quitted)</span> <del><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Rei</del></div>
-        <div class="pagehidden" id="reic">
-            <p>A nice monster that I came across! I got along with her quite well.</p>
-            <p>We once spent a whole night talking about things and chilling out.</p>
-            <p>...I wonder where she has been.</p>
-            <p style="opacity: 0.5;">(Some of Miru's memories about her have faded.)</p>
-        </div>
-
-        <div class="textbox-short interact" id="sarth"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Sarth</div>
+        <div class="textbox-short interact" id="sarth"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Sarth<span class="rep white">45</span></div>
         <div class="pagehidden" id="sarthc">
             <p>The church priest! Looks a little scary with all the arms they have, though.</p>
             <p>I've come across them from time to time, but... euh...</p>
             <p style="opacity: 0.5;">(Miru tried to recall more, however to no avail. Miru needs to familiarize with them more.)</p>
         </div>
 
-        <div class="textbox-short interact" id="calion"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Calion</div>
+        <div class="textbox-short interact" id="calion"><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Calion<span class="rep gray">??</span></div>
         <div class="pagehidden" id="calionc">
             <p>...?</p>
             <p style="opacity: 0.5;">(Miru has seen too little of this person to form an opinion on him.)</p>
         </div>
 
-        <div class="textbox-short interact" id="jk"><span class="darkner">♡</span> J.K.</div>
+        <div class="textbox-short interact" id="jk"><span class="darkner">♡</span> J.K.<span class="rep gray">??</span></div>
         <div class="pagehidden" id="jkc">
             <p>The one music disc that Clover carried, and the one that the <i>old man</i> tried eating...</p>
             <p>I knew from Oracle that this disc is a Darkner... <i>I really hope they're fine...</i></p>
-            <p style="opacity: 0.5">(Miru has yet to met this Darkner.)</p>
+            <p style="opacity: 0.5">(Miru has yet to met this Darkner in person.)</p>
         </div>
 
-        <div class="textbox-short interact" id="oracle"><span class="darkner">♡</span> Oracle</div>
+        <div class="textbox-short interact" id="oracle"><span class="darkner">♡</span> Oracle<span class="rep white">66</span></div>
         <div class="pagehidden" id="oraclec">
             <p>The first Darkner that I really had conversations with... They saw me when I entered the Dark World trying to distract myself from <i>that goddamn chase and allat</i>...</p>
             <p>They decided to just follow me making sure I was safe and let me explore the fortress on my own. I... seriously don't know what to feel about this. On one hand, I'm... really fine on my own. Some of the Darkners that I encountered midway were very aggressive, but I am strong enough to withstand their attacks and either fend off or talk them down, and they safeguarding me seemed excessive. But on the other hand... I'm really glad they actually got me to know more about this place and talked with me while I was down.</p>
             <p>The Dark World... sure is more than a fantasy.</p>
         </div>
 
-        <div class="textbox-short interact" id="thaumos"><span class="darkner">♡</span> Thaumos</div>
+        <div class="textbox-short interact" id="thesis"><span class="darkner">♡</span> Thesis<span class="rep white">68</span></div>
+        <div class="pagehidden" id="thesisc">
+            <p>Thesis Arcana, the one mage in the Dark World and the one magical book in the Light World. I met him when I once when to the Dark World to see what was new there.</p>
+            <p>He runs a library in the Dark World, located approximately 100 meters away from the Fortress, And apparently, the library is also a place for Darkners' community get-together. Heard from him the Fortress isn't so good as a place for casual things...</p>
+            <p>He requested me to bring him to the Light World, a.k.a. where I / we live and do stuff. I did, but then I had to put him in the book return of our library. Turned out it was a wrong move - the old man took that and decided to scribble on it.</p>
+            <p><i>I snatched Thesis back from his hands violently and ran away.</i></p>
+            <p>He remained conscious in the Light World, and with my travels around drew a map of Newtown in his own pages! And he seems to also have kept a record of the Lightners he has met. I sort of wanna see my own record...</p>
+            <p style="opacity: 0.5">(Thank goodness the old man didn't think of EATING HIM...)</p>
+        </div>
+
+        <div class="textbox-short interact" id="thaumos"><span class="darkner">♡</span> Thaumos<span class="rep gray">??</span></div>
         <div class="pagehidden" id="thaumosc">
             <p>Oracle talked about them... And apparently they are... the prince of some sort?</p>
             <p style="opacity: 0.5">(Miru has yet to met this Darkner.)</p>
         </div>
 
-        <div class="textbox-short interact" id="eggnog"><span class="darkner">♡</span> Eggnog</div>
+        <div class="textbox-short interact" id="eggnog"><span class="darkner">♡</span> Eggnog<span class="rep gray">??</span></div>
         <div class="pagehidden" id="eggnogc">
             <p style="opacity: 0.5">(Miru has yet to met this Darkner.)</p>
         </div>
 
-        <div class="textbox-short interact" id="pigeons">Pigeon Mafia</div>
+        <div class="textbox-short interact" id="pigeons">Pigeon Mafia<span class="rep fav">82</span></div>
         <div class="pagehidden" id="pigeonsc">
             <p>The pigeons living near my house! ...People named them the Pigeon Mafia.</p>
             <p>Seriously, I wouldn't object. They sit in people's car without permission, including mine. Still... pigeons cutey.</p>
             <p>In fact, I have to take a few of them away from my house... Riv has been breeding the pigeons. I need to talk to her on that, or people might be very troubled.</p>
             <p>Also, if you have heard of Criminell... Don't worry, he's living his great life inside the jail. ...And apparently he underwent mitosis and named the production a freaking integral.</p>
             <p style="opacity:0.5;">(Cue other people looking at each others terrified after seeing <span class="math">∫∫(arcsin⁸(<i>x</i>)·3<i>x</i>³√(3<i>x</i>)·4<i>xy</i>)d<i>y</i>d<i>x</i></span>)</p>
+        </div>
+
+        <div class="textbox-short interact gray" id="novah"><span class="tag">410</span> <del><span class="ki">❤</span> Novah</del><span class="rep white">67</span></div>
+        <div class="pagehidden" id="novahc">
+            <p>His name's Novah, known as the one who cooks (literally) in our school.</p>
+            <p>And he's the person who warned us about the "gas leak"... Wondering what'd happen if he saw what's inside the "gas leak".</p>
+            <p>I haven't seen him recently. I wonder if he's doing well.</p>
+        </div>
+
+        <div class="textbox-short interact gray" id="rei"><span class="tag">410</span> <del><span style="transform: scaleY(-1); color:white; display: inline-block;">❤</span> Rei</del><span class="rep white">71</span></div>
+        <div class="pagehidden" id="reic">
+            <p>A nice monster that I came across! I got along with her quite well.</p>
+            <p>We once spent a whole night talking about things and chilling out.</p>
+            <p>...I wonder where she has been.</p>
+            <p style="opacity: 0.5;">(Some of Miru's memories about her have faded.)</p>
         </div>
     </div>
 
@@ -376,12 +460,12 @@
             'locke',
             'noah',
             'zogko',
-            'jk',
-            'eggnog',
+            'jk', //not met
+            'eggnog', //not met
             'rei', //quitted
             'gale',
             'blaze',
-            'calion',
+            'calion', 
             'novah', //quitted
             'sarth',
             'terry', //mia
@@ -392,19 +476,22 @@
             'dally',
             'wilder',
             'echo',
-            'wally',
             'will',
             'sophia',
-            'blakely',
+            'blakely', //not added yet
             'gizwald',
             'salem',
-            'kate',
-            'eva',
-            'berry',
-            'sky',
+            'kate', //not added yet
+            'eva', //not added yet
+            'berry', //not added yet; trait unknown
+            'sky', //not added yet
             'april',
             'oracle',
-            'pigeons'
+            'pigeons',
+            'wally', //banned; not added yet
+            'thesis',
+            'spectre', //trait unknown
+            'finn' //tempbanned; not added yet
         ]
 
         function expansion(id){
