@@ -347,6 +347,10 @@ hide:hover {
     }
 } /* Autoshrink */
 
+pre{
+    font-size: 16px;
+}
+
 /*
 @media screen and (max-width: 768px){
     body{

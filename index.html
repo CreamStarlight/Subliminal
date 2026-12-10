@@ -24,44 +24,12 @@
     <div class="main autoshrink" style="background-image: url('img/fountain.png'); background-repeat: no-repeat; background-position: center; background-size:cover;">
         <div class="centered floater" id="float" inert>
             <img src="img/subliminalHD.png" class="autoshrink" />
-            <p class="outlined" id="sign">P R E L U D E</p>
-            <p class="outlined" id="signCN" style="display: none;">序&emsp;&emsp;幕</p>
+            <p class="outlined" id="sign">C H A P T E R&emsp;1</p>
+            <p class="outlined" id="signCN" style="display: none;">第&emsp;一&emsp;章</p>
             <p style="margin-top: 0px; font-size: 48px;" class="outlined" id="sign2">O U T&emsp;&emsp;N O W</p>
             <p style="margin-top: 0px; font-size: 48px; display:none;" class="outlined" id="signCN2">开&emsp;幕</p>
         </div>
     </div>
-    <script>
-        if(localStorage.getItem('animReduce')=='true'){
-            document.getElementById("float").className='centered';
-        }
-        var rel=new Date(Date.parse('2026-11-16T00:00:00'));
-        function getUTCTime() {
-	        let d1 = new Date();
-    	    let d2 = new Date(d1.getUTCFullYear(), d1.getUTCMonth(), d1.getUTCDate(), d1.getUTCHours(), d1.getUTCMinutes(), d1.getUTCSeconds());
-	        return Date.parse(d2);
-        }
-        function o(){
-            const e=document.getElementById('TIMER');
-            var f='';
-            var diff=Math.max(0,rel-getUTCTime());
-            var days=Math.floor(diff/(86400000));
-            var hrs=Math.floor((diff/(3600000))%24);
-            var mns=Math.floor((diff/(60000))%60);
-            var scs=Math.floor((diff/(1000))%60);
-            if(days<10)f=f+'0';
-            f=f+days.toString()+' : ';
-            if(hrs<10)f=f+'0';
-            f=f+hrs.toString()+' : ';
-            if(mns<10)f=f+'0';
-            f=f+mns.toString()+' : ';
-            if(scs<10)f=f+'0';
-            f=f+scs.toString();
-            e.textContent=f;
-            return;
-        }
-        o();
-        setInterval(o,1000);
-    </script>
 
     <div class="centered" style="margin-top: 200px;" id="prologue">
         <p>Long ago, a legend was whispered among shadows.</p>
@@ -99,6 +67,7 @@
         <div class="textbox-short inaccessible" id="evt">SIGNIFICANT EVENTS</div>
         <div class="textbox-short interact" id="crc">CHARACTERS</div>
         <div class="textbox-short inaccessible" id="mrl">MIRU'S LOG</div>
+        <div class="textbox-short inaccessible" id="arc">THE ARCHIVES</div>
     </div>
     <div class="main centered" id="menuCN" style="display: none;">
         <p>这个世界正在等待着你的到来。</p>
@@ -106,8 +75,9 @@
         <div class="textbox-short interact" id="wldb">世界总览</div>
         <div class="textbox-short interact" id="pcsb">重要地点</div>
         <div class="textbox-short inaccessible" id="evtb">重大事件（无法访问）</div>
-        <div class="textbox-short interact" id="crcb">角色（本地化未完成）</div>
+        <div class="textbox-short interact" id="crcb">角色（本地化严重落后）</div>
         <div class="textbox-short inaccessible" id="mrlb">米露的日志（无法访问）</div>
+        <div class="textbox-short inaccessible" id="arcb">档案馆（无法访问）</div>
     </div>
     <script>
         document.getElementById('ovv').addEventListener("click", function(){
@@ -138,24 +108,3 @@
     </script>
 </body>
 </html>
-
-<!--
-很久以前，一副传说在暗影中（被）传诵。
-
-这是一个关于希望和梦想的传说，亦是一个关于光明和黑暗的传说。
-
-然而在这幅传说尚未成形之时，
-预言无法告知的意外发生了。
-
-巍然，直奔天际的喷泉，在预言所见之前，提前/预先从黑暗中涌现。
-
-这将会导致什么？
-
-在小镇上所有人类和怪物的共睹下，
-
-这阈下之旅会将我们卷向何方？
-
-…
-
-答案自会展开。
--->
