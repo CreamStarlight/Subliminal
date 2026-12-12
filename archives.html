@@ -15,6 +15,21 @@
             margin-bottom: 0px;
             line-height: 1.2;
         }
+        .category{
+            font-family: "MarsNeedsCunni";
+            font-size: 16px;
+            border: 3px solid white;
+            padding-bottom: 0px;
+            padding-top:0px;
+            padding-left:2px;
+            padding-right:0px;
+            margin: 0px 3px;
+        }
+        #itemContent p{
+            margin-top: 12px;
+            margin-bottom: 12px;
+            line-height: 1.1;
+        }
     </style>
 </head>
 <body>
@@ -35,12 +50,18 @@
         <div style="width: 100%; display: flex;">
             <div id="itemList" style="width: 30%; height: 60vh; border: 6px solid white; margin: 6px; padding: 6px 6px; overflow-y: auto;">
                 <p style="text-align: center;" id="mark">Items</p>
+                <!--
+                <div id="categories" style="display:flex; flex-direction: row; overflow-x: auto;">
+                    <span class="category interact">All</span>
+                    <span class="category interact">Literacy</span>
+                </div>
+                -->
                 <p style="opacity: 0.5" id="reading">(We're loading stuff there... Please be patient!)</p>
                 <div id="tableOfItems">
                     
                 </div>
             </div>
-            <div id="itemContent" style="width: 70%; height: 60vh; border: 6px solid white; margin: 6px; padding: 6px 6px">
+            <div id="itemContent" style="width: 70%; height: 60vh; border: 6px solid white; margin: 6px; padding: 6px 6px; overflow-y: auto;">
                 <p style="opacity: 0.5" id="waiting">(Click on any of the item to view the content.)</p>
             </div>
         </div>

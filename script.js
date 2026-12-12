@@ -146,6 +146,18 @@ let sidebarTable=[
 		contentCN: "重要地点"
 	},
 	{
+		type:"a",
+		url:"characters.html",
+		content:"CHARACTERS",
+		contentCN:"角色"
+	},
+	{
+		type:"a",
+		url:"archives.html",
+		content:"THE ARCHIVES",
+		contentCN:"档案馆"
+	},
+	{
 		type:"p",
 		content:"EXTERNAL LANDINGS",
 		contentCN: "外部网站"

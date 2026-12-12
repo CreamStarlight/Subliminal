@@ -3,5 +3,20 @@
         "name": "Example",
         "author": "Miru Novae",
         "filename": "test.md"
+    },
+    {
+        "name": "Hello World",
+        "author": "Calion",
+        "filename": "helloworld.md"
+    },
+    {
+        "name":"Dreaming",
+        "author":"Fyre",
+        "filename":"dreaming.md"
+    },
+    {
+        "name":"Sword of Legend",
+        "author":"Clover",
+        "filename":"sword.md"
     }
 ]

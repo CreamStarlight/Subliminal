@@ -61,6 +61,10 @@ var transTable={
     tagItem:{
         en:"Items",
         zhHans:"物品"
+    },
+    itemDesc:{
+        en:(name, auth)=>`${name} <span style="opacity: 0.5">by ${auth}</span>`,
+        zhHans:(name, auth)=>`${name} <span style="opacity: 0.5">—— ${auth}</span>`
     }
 }
 
@@ -146,7 +150,7 @@ function createTabs(){
 
         let tab=document.createElement("p");
         tab.className="interact";
-        tab.innerHTML=itemName+" <span style='opacity: 0.5'>by "+itemAuth+"</span>";
+        tab.innerHTML=transTable.itemDesc[lang](itemName,itemAuth);
         
         tab.addEventListener('click', ()=>{
             showFile(e.name, e.author, e.filename);
