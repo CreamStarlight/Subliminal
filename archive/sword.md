@@ -13,5 +13,3 @@ He would raise his sword, preparing to fight...
 But he didn't have experience in battle, only dummy-training.
 
 **-TO BE CONTINUED-**
-
-<span style="opacity: 0.5">(This might not appear as in-game, as Cream/Miru fixed a few grammar and wording errors in it.)</span>

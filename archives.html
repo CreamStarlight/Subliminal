@@ -35,6 +35,12 @@
             margin-bottom: 12px;
             line-height: 1.1;
         }
+        #itemContent p:first-of-type{
+            margin-top: 0px;
+        }
+        #itemContent p:last-of-type{
+            margin-bottom: 0px;
+        }
     </style>
 </head>
 <body>
@@ -54,23 +60,23 @@
         <p id="current" style="opacity: 0.5">Currently viewing: None</p>
         <div style="width: 100%; display: flex;">
             <div id="itemList" style="width: 30%; height: 60vh; border: 6px solid white; margin: 6px; padding: 6px 6px; overflow-y: auto;">
-                <p style="text-align: center;" id="mark">Items</p>
-                <!--
-                
-                <div id="categories" style="display:flex; flex-direction: row; overflow-x: auto;">
-                    <span class="category interact">All</span>
-                    <span class="category interact">Literature</span>
-                    <span class="category interact">Debug</span>
+                <div>
+                    <span id="mark">Items</span>
+                    <span style="float: right; opacity: 0.5" id="displayed">0</span>
                 </div>
-                
-                -->
+                <div id="categories" style="display:flex; flex-direction: row; overflow-x: auto;">
+                    <!-- Category filter buttons -->
+                </div>
                 <p style="opacity: 0.5" id="reading">(We're loading stuff there... Please be patient!)</p>
                 <div id="tableOfItems">
-                    
+                    <!-- Items -->
                 </div>
             </div>
-            <div id="itemContent" style="width: 70%; height: 60vh; border: 6px solid white; margin: 6px; padding: 6px 6px; overflow-y: auto;">
+            <div id="itemWindow" style="width: 70%; height: 60vh; border: 6px solid white; margin: 6px; padding: 6px 6px; overflow-y: auto;">
                 <p style="opacity: 0.5" id="waiting">(Markdown processing script still loading.)</p>
+                <div id="itemContent">
+                    <!-- Contents of an item -->
+                </div>
             </div>
         </div>
     </div>

@@ -2,25 +2,29 @@
     {
         "name": "Example",
         "author": "Miru Novae",
-        "filename": "test.md",
-        "category":"debug"
+        "filename": "test",
+        "category":"debug",
+        "label":[]
     },
     {
         "name": "Hello World",
         "author": "Calion",
-        "filename": "helloworld.md",
-        "category":"literature"
+        "filename": "helloworld",
+        "category":"literature",
+        "label":[]
     },
     {
         "name":"Dreaming",
         "author":"Fyre",
-        "filename":"dreaming.md",
-        "category":"literature"
+        "filename":"dreaming",
+        "category":"literature",
+        "label":[]
     },
     {
         "name":"Sword of Legend",
         "author":"Clover",
-        "filename":"sword.md",
-        "category":"literature"
+        "filename":"sword",
+        "category":"literature",
+        "label":["edited"]
     }
 ]

@@ -7,18 +7,7 @@ var languageSuffix={
     zhHans:"_CN",
     default:""
 };
-
-function template(strings, ...keys) {
-    return (...values) => {
-        const dict = values[values.length - 1] || {};
-        const result = [strings[0]];
-        keys.forEach((key, i) => {
-            const value = Number.isInteger(key) ? values[key] : dict[key];
-            result.push(value, strings[i + 1]);
-        });
-        return result.join("");
-    };
-}
+var totalItems=0;
 
 var transTable={
     title:{
@@ -51,10 +40,6 @@ var transTable={
         loadFile:{
             en:"(Fetching item content...)",
             zhHans:"（正在读取物品内容……）"
-        },
-        loadMarked:{
-            en:"(Markdown reader still loading... Might be a bit slow.)",
-            zhHans:"（Markdown处理脚本还在加载，可能会有点慢，也许可以耐心一点？）"
         }
     },
     curRead:{
@@ -74,6 +59,30 @@ var transTable={
     itemDesc:{
         en:(name, auth)=>`${name} <span style="opacity: 0.5">by ${auth}</span>`,
         zhHans:(name, auth)=>`${name} <span style="opacity: 0.5">—— ${auth}</span>`
+    },
+    contLabel:{
+        edited:{
+            en:'(This might not appear as in-game, as Cream/Miru fixed a few grammar and wording errors in it.)',
+            zhHans:'（由于克利姆/米露修了几处语法和用词错误，这个物品的内容与游戏内对应物不同。）'
+        },
+        deprecated:{
+            en:'<span style="color: red">(This item has been sent into the void realm and no longer be counted as a part of Subliminal...)</span>',
+            zhHans:'<span style="color: red">（这个物品以及相关剧情已经被废弃了……）</span>'
+        },
+        legacy:{
+            en:'(You found the bits from Subliminal\'s legacy. There\'s not many of them now...)',
+            zhHans:'（这是……从2026年8月时期的旧Subliminal遗留下来的东西？！也许你应该好好读读，这里还有的这类物品不多了……）'
+        }
+    }
+}
+
+var labelAttribs={
+    edited:{},
+    deprecated:{
+        color:"red"
+    },
+    legacy:{
+        opacity: 0.5
     }
 }
 
@@ -100,14 +109,31 @@ var keys=[
     }
 ]
 
+var labelStorage={};
+
 function transFlush(){
     keys.forEach(e=>{
         document.getElementById(e.id).innerHTML=e.key[lang];
     })
 }
 
+var categoryDisp={
+    all:function(c){
+        return true;
+    },
+    literature:function(c){
+        if(c=="literature")return true;
+        return false;
+    },
+    debug:function(c){
+        if(c=="debug")return true;
+        return false;
+    }
+}
+
 async function showFile(name, auth, filename){
     const window=document.getElementById('itemContent');
+    const waiting=document.getElementById("waiting");
     if(itemContent){
         console.log('Window found! Flushing.');
     }else{
@@ -116,14 +142,12 @@ async function showFile(name, auth, filename){
     }
     var resp;
     try{
-        resp=await fetch('archive/'+filename);
+        resp=await fetch('archive/'+filename+'.md');
     }catch(e){
         console.log("Something went wrong... ",e);
     }
     if(!resp.ok){
-        const waiting=document.getElementById("waiting");
         if(waiting){
-            waiting.style.display="block";
             waiting.innerHTML=`<span style='color: red'>${transTable.contTip.error[lang]}</span>`;
             return;
         }
@@ -131,12 +155,33 @@ async function showFile(name, auth, filename){
     const file = (await resp.text()).replaceAll('\r\n', '\n').replaceAll('\r', '\n');
     
     let content=marked.parse(file);
-    console.log(marked.parse(file));
     window.innerHTML=content;
+    waiting.innerHTML="";
+    
+    var first=true;
+    labelStorage[filename].forEach(label=>{
+        if(first){
+            first=false;
+        }else{
+            waiting.append("<br/>");   
+        }
+        waiting.innerHTML=waiting.innerHTML+(transTable.contLabel[label][lang]);
+    })
+
     const cur=document.getElementById("current");
     if (cur){
         cur.innerHTML=transTable.curRead.reading[lang](name,auth);
     }
+}
+
+function changeDisplayed(n){
+    let str;
+    if(n==totalItems){
+        str=totalItems.toString();
+    }else{
+        str=n.toString()+'/'+totalItems.toString();
+    }
+    document.getElementById("displayed").textContent=str;
 }
 
 function createTabs(){
@@ -156,27 +201,58 @@ function createTabs(){
         const itemName=e.name;
         const itemAuth=e.author;
         const itemFile=e.filename;
+        const itemLabel=e.label;
 
         let tab=document.createElement("p");
         tab.className="interact";
         tab.innerHTML=transTable.itemDesc[lang](itemName,itemAuth);
-        
+        tab.id="item_"+itemFile;
         tab.addEventListener('click', ()=>{
             showFile(e.name, e.author, e.filename);
         })
 
+        itemLabel.forEach(label=>{
+            for(let effect in labelAttribs[label]){
+                tab.style[effect]=labelAttribs[label][effect];
+            }
+        })
+        labelStorage[itemFile]=itemLabel;
         items.append(tab);
+        totalItems=totalItems+1;
     });
-    
+    changeDisplayed(totalItems);
     if(waiting)waiting.style.display="none";
-} 
+}
+
+function buildFilter(){
+    const tab=document.getElementById("categories");
+    for(let category in categoryDisp){
+        let button=document.createElement("span");
+        button.className="category interact";
+        button.textContent=category;
+        button.addEventListener("click",()=>{
+            var i=0;
+            archiveData.forEach(e=>{
+                const itemInstance=document.getElementById("item_"+e.filename);
+                const itemCategory=e.category;
+                if(categoryDisp[category](itemCategory)){
+                    itemInstance.style.display="block";
+                    i=i+1;
+                }else{
+                    itemInstance.style.display="none";
+                }
+            })
+            changeDisplayed(i);
+        })
+        tab.append(button);
+    }
+}
 
 async function readArchives(){
     try{
         const resp=await fetch("archive/archList.json").then(resp=>resp.json()).then(data=>{
             archiveData=data;
         }).then(createTabs).catch(error=>console.log("Something went wrong... ",error));
-        console.log(archiveData);
     }catch(e){
         console.error("The archives failed to read the index! ",e);
     }
@@ -185,3 +261,4 @@ async function readArchives(){
 
 transFlush();
 readArchives();
+buildFilter();
