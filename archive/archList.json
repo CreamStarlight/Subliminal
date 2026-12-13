@@ -2,21 +2,25 @@
     {
         "name": "Example",
         "author": "Miru Novae",
-        "filename": "test.md"
+        "filename": "test.md",
+        "category":"debug"
     },
     {
         "name": "Hello World",
         "author": "Calion",
-        "filename": "helloworld.md"
+        "filename": "helloworld.md",
+        "category":"literature"
     },
     {
         "name":"Dreaming",
         "author":"Fyre",
-        "filename":"dreaming.md"
+        "filename":"dreaming.md",
+        "category":"literature"
     },
     {
         "name":"Sword of Legend",
         "author":"Clover",
-        "filename":"sword.md"
+        "filename":"sword.md",
+        "category":"literature"
     }
 ]

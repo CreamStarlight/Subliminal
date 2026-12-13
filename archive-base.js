@@ -4,7 +4,8 @@ var lang=optionTable.language;
 var archiveData=[];
 var languageSuffix={
     en:"",
-    zhHans:"_CN"
+    zhHans:"_CN",
+    default:""
 };
 
 function template(strings, ...keys) {
@@ -46,6 +47,14 @@ var transTable={
         nothing:{
             en:"(...It doesn't seem like there are any items existing here. Come back later?)",
             zhHans:"（目前档案馆还没收藏任何东西。过几天再来吧？）"
+        },
+        loadFile:{
+            en:"(Fetching item content...)",
+            zhHans:"（正在读取物品内容……）"
+        },
+        loadMarked:{
+            en:"(Markdown reader still loading... Might be a bit slow.)",
+            zhHans:"（Markdown处理脚本还在加载，可能会有点慢，也许可以耐心一点？）"
         }
     },
     curRead:{

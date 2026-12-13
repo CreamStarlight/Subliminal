@@ -3,11 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=0.7, minimum-scale=0.7">
-    <meta name="description" content="THE CONCEPT OF SUBLIMINAL.">
-    <title>SURVEY_SUBLIMINAL</title>
+    <meta name="description" content="THE ARCHIVES WITHIN THE SUBLIMINAL WORLD.">
+    <title>SUBLIMINAL_ARCHIVES</title>
     <link rel="stylesheet" type="text/css" href="style.css">
+    <script>
+        function indicator(){
+            document.getElementById('waiting').innerHTML="(Click on any of the item to view the content.)";
+        }
+    </script>
     <script src="script.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js" defer onload="indicator()"></script>
     <script src="archive-base.js" defer></script>
     <style>
         p{
@@ -51,10 +56,13 @@
             <div id="itemList" style="width: 30%; height: 60vh; border: 6px solid white; margin: 6px; padding: 6px 6px; overflow-y: auto;">
                 <p style="text-align: center;" id="mark">Items</p>
                 <!--
+                
                 <div id="categories" style="display:flex; flex-direction: row; overflow-x: auto;">
                     <span class="category interact">All</span>
-                    <span class="category interact">Literacy</span>
+                    <span class="category interact">Literature</span>
+                    <span class="category interact">Debug</span>
                 </div>
+                
                 -->
                 <p style="opacity: 0.5" id="reading">(We're loading stuff there... Please be patient!)</p>
                 <div id="tableOfItems">
@@ -62,7 +70,7 @@
                 </div>
             </div>
             <div id="itemContent" style="width: 70%; height: 60vh; border: 6px solid white; margin: 6px; padding: 6px 6px; overflow-y: auto;">
-                <p style="opacity: 0.5" id="waiting">(Click on any of the item to view the content.)</p>
+                <p style="opacity: 0.5" id="waiting">(Markdown processing script still loading.)</p>
             </div>
         </div>
     </div>
