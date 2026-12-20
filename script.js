@@ -268,7 +268,7 @@ function sidebarMaker(){
 				insertion=insertion+">"+ins+"</p>";
 				break;
 			case "a":
-				if(window.location.href.includes(tab.url)){
+				if(window.location.pathname.includes(tab.url)){
 					insertion=insertion+"<a href='#'><strong>"+ins+"</strong></a>";
 				}else{
 					insertion=insertion+"<a href='"+tab.url+"'>"+ins+"</a>";

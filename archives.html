@@ -28,7 +28,14 @@
             padding-top:0px;
             padding-left:4px;
             padding-right:2px;
-            margin: 0px 3px;
+            margin: 0px 2px;
+            white-space: nowrap;
+        }
+        .category:first-of-type{
+            margin-left:4px;
+        }
+        .category:last-of-type{
+            margin-right:4px;
         }
         #itemContent p{
             margin-top: 12px;
@@ -59,12 +66,15 @@
         <h1 class="centered" id="titlesd">THE ARCHIVES</h1>
         <p id="current" style="opacity: 0.5">Currently viewing: None</p>
         <div style="width: 100%; display: flex;">
-            <div id="itemList" style="width: 30%; height: 60vh; border: 6px solid white; margin: 6px; padding: 6px 6px; overflow-y: auto; -ms-overflow-style: none; scrollbar-width: none; -webkit-scrollbar:none;">
+            <div id="itemList" style="width: 30%; height: 60vh; border: 6px solid white; margin: 6px; padding: 6px 6px; overflow-y: auto; -ms-overflow-style: none; scrollbar-width: none; -webkit-scrollbar:none; position:relative;">
                 <div>
                     <span id="mark">Items</span>
-                    <span style="float: right; opacity: 0.5" id="displayed">0</span>
+                    <span style="float: right; opacity: 0.5; font-family: 'MarsNeedsCunni'; font-size: 16px;" id="displayed">0</span>
                 </div>
-                <div id="categories" style="display:flex; flex-direction: row; overflow-x: auto;">
+
+                <img src="img/ui/scroll-left.png" width="10" style="position: absolute; left:0px; top: 38px; display:none;" id="cat-L" onclick="document.getElementById('categories').scrollBy({top:0,left:-100,behavior:'smooth'});">
+                <img src="img/ui/scroll-right.png" width="10" style="position: absolute; right:0px; top: 38px; display:none;" id="cat-R" onclick="document.getElementById('categories').scrollBy({top:0,left:100,behavior:'smooth'});">
+                <div id="categories" style="display:flex; flex-direction: row; overflow-x: auto; overflow-y:hidden; -ms-overflow-style: none; scrollbar-width: none; -webkit-scrollbar:none;">
                     <!-- Category filter buttons -->
                 </div>
                 <p style="opacity: 0.5" id="reading">(We're loading stuff there... Please be patient!)</p>

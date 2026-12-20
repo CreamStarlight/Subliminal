@@ -254,6 +254,10 @@ function buildFilter(){
         })
         tab.append(button);
     }
+    if(tab.scrollWidth>tab.clientWidth){
+        document.getElementById("cat-L").style.display="block";
+        document.getElementById("cat-R").style.display="block";
+    }
 }
 
 async function readArchives(){
