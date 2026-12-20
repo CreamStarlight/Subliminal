@@ -38,18 +38,15 @@
 
         <div class="textbox-short interact" id="sch"><span class="lw">LW · Newtown</span> · School</div>
         <div class="pagehidden" id="schc">
-            <p>The place where students have classes, and also where the Grand Fountain is located at.</p>
-            <p>The room which Grand Fountain is in is claimed to have a gas leak, and people first investigated. After some time, they decided to block off the area where the "gas leak" sits, but there is another way to get in there.</p>
-            <p>As for the school as a place of education, due to some issues, the teachers are often absent. Guess at times Subliminal do lack people.</p>
-            <br/>
-            <p>1F: Classrooms 101, 102, Nurse's Office, Teacher's Office, and the Grand Fountain</p>
-            <p>2F: Cafeteria, art / computer science / music classrooms, Clubroom, Utility Room</p>
+            <p>The place where students have classes at... and it tends to be vacant most of the days.</p>
+            <p>Due to some problems that occurred recently, the school changed some of its doors to more secure iron doors. This also means that some of the rooms are inaccessible, for example the Clubroom.</p>
+            <p>You can get musical instruments there if you want to.</p>
         </div>
 
         <div class="textbox-short interact" id="chu"><span class="lw">LW · Newtown</span> · Church</div>
         <div class="pagehidden" id="chuc">
             <p>The place where people have sermens. The sermens are held by Sarth.</p>
-            <p>Nothing very special about this place... might worth a visit though.</p>
+            <p>Recently, the church seems to be invaded by an organization called Kingsman Gang...</p>
         </div>
 
         <div class="textbox-short interact" id="apa"><span class="lw">LW · Newtown</span> · Apartment Buildings A &amp; B</div>
@@ -67,14 +64,21 @@
 
         <div class="textbox-short interact" id="cst"><span class="dw">DW · Grand Fount</span> · The Fortress</div>
         <div class="pagehidden" id="cstc">
-            <p>Where the darkners live and where the Grand Fountain sits. Not much is currently known.</p>
-            <p>Though, at least we already knew that something interesting will most likely happen here...</p>
-            <p>...Oh and it's still a WIP yet.</p>
+            <p>Where the darkners live and where the Grand Fountain sits.</p>
+            <p>Heard to be completely designed by a darkner named Thaumos. While it is meant as a place of community, some of the darkners don't seem to be content with its structure and vibes.</p>
+            <p>Has ~5 floors. Several darkners and even lightners have their own places to stay here.</p>
+        </div>
+
+        <div class="textbox-short interact" id="lib"><span class="dw">DW · Grand Fount</span> · The Library</div>
+        <div class="pagehidden" id="libc">
+            <p>While this place serves as its intended purpose, it is also tweaked for a few more things.</p>
+            <p>The library is mainly a place for people to read in. Some of the books there are magical, and people can take advantage of them by using the enchanting table near them, to strengthen their equipment.</p>
+            <p>This library also serves as a place for community get-together. Thesis opened a small stall on 3F for people to come over and enjoy stuff, and if they want they can even hold party there.</p>
         </div>
     </div>
 
     <div class="content" id="contentCN" style="display: none;">
-        <h1 class="centered">重要地点</h1>
+        <h1 class="centered">地点大全</h1>
         <div class="textbox-short interact" id="hmt_z"><span class="lw">光世界</span> 崭新小镇</div>
         <div class="pagehidden" id="hmt_zc">
             <p>区域大小：总计1000&times;1000；实际约500&times;500</p>
@@ -94,7 +98,8 @@
             'apa',
             'chu',
             'cst',
-            'wor'
+            'wor',
+            'lib'
         ]
 
         function expansion(id){
@@ -109,7 +114,9 @@
         }
 
         inter.forEach(slot=>{
-            document.getElementById(slot).addEventListener("click",()=>expansion(slot));
+            if(document.getElementById(slot)){
+                document.getElementById(slot).addEventListener("click",()=>expansion(slot));
+            }
             if(document.getElementById(slot+'_z')){
                 document.getElementById(slot+'_z').addEventListener("click",()=>expansion(slot+'_z'));
             }

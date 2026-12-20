@@ -73,6 +73,10 @@ var transTable={
             en:'(You found the bits from Subliminal\'s legacy. There\'s not many of them now...)',
             zhHans:'（这是……从2026年8月时期的旧Subliminal遗留下来的东西？！也许你应该好好读读，这里还有的这类物品不多了……）'
         }
+    },
+    readTip:{
+        en:'Tip: If the content window cannot display the full content, try scrolling.',
+        zhHans:'提示：物品内容显示不全的话可以试试用鼠标滚动！'
     }
 }
 
@@ -106,6 +110,10 @@ var keys=[
     {
         id: "mark",
         key: transTable.tagItem
+    },
+    {
+        id: "tip",
+        key: transTable.readTip
     }
 ]
 
