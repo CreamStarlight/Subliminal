@@ -13,35 +13,7 @@
         },
         "revert": true
     },
-    "miru novae": {
-        "con": {
-            "en": "You're not her. Pick another name, please.",
-            "zhHans": "你不是她。另外找个名字吧。"
-        },
-        "revert": true
-    },
-    "miru_novae": {
-        "con": {
-            "en": "You're not her. Pick another name, please.",
-            "zhHans": "你不是她。另外找个名字吧。"
-        },
-        "revert": true
-    },
     "creamstarlight": {
-        "con": {
-            "en": "You're not her. Pick another name, please.",
-            "zhHans": "你不是她。另外找个名字吧。"
-        },
-        "revert": true
-    },
-    "cream starlight": {
-        "con": {
-            "en": "You're not her. Pick another name, please.",
-            "zhHans": "你不是她。另外找个名字吧。"
-        },
-        "revert": true
-    },
-    "cream_starlight": {
         "con": {
             "en": "You're not her. Pick another name, please.",
             "zhHans": "你不是她。另外找个名字吧。"
@@ -90,7 +62,7 @@
         },
         "revert": false
     },
-    "kris dreemurr": {
+    "krisdreemurr": {
         "con": {
             "en": "An oddly familiar name...",
             "zhHans": "这个名字怪熟悉的……"
@@ -146,13 +118,6 @@
         },
         "revert": false
     },
-    "toby fox": {
-        "con": {
-            "en": "Annoying Dog intensifies.",
-            "zhHans": "神烦狗加剧了。"
-        },
-        "revert": false
-    },
     "tem": {
         "con": {
             "en": "hOi!",
@@ -168,13 +133,6 @@
         "revert": false
     },
     "temmiechang": {
-        "con": {
-            "en": "Okay, now this is something.",
-            "zhHans": "你甚至记住了她的全名……"
-        },
-        "revert": false
-    },
-    "temmie chang": {
         "con": {
             "en": "Okay, now this is something.",
             "zhHans": "你甚至记住了她的全名……"
@@ -202,7 +160,7 @@
         },
         "revert": false
     },
-    "joe biden": {
+    "joebiden": {
         "con": {
             "en": "The end of the world as we know it.",
             "zhHans": "众所周知，这个老爷就是世界末日。"
@@ -335,7 +293,7 @@
         },
         "revert": false
     },
-    "toriel dreemurr": {
+    "torieldreemurr": {
         "con": {
             "en": "<i>deploys jitterbugs</i>",
             "zhHans": "Kris睡不着了。"
@@ -391,7 +349,7 @@
         },
         "revert": false
     },
-    "asgore dreemurr": {
+    "asgoredreemurr": {
         "con": {
             "en": "Yea he kinda can be as gorey as he seems /j",
             "zhHans": "毛茸茸好好先生？行吧。"
@@ -412,7 +370,7 @@
         },
         "revert": false
     },
-    "asriel dreemurr": {
+    "asrieldreemurr": {
         "con": {
             "en": "A weeping boy? God of Hyperdeath? Both.",
             "zhHans": "爱哭鬼？超死神？都是。"
@@ -426,7 +384,7 @@
         },
         "revert": false
     },
-    "gerson boom": {
+    "gersonboom": {
         "con": {
             "en": "Gyaa ha ha!",
             "zhHans": "补牙 补牙 补牙"
@@ -489,28 +447,28 @@
         },
         "revert": false
     },
-    "fuck you": {
+    "fuckyou": {
         "con": {
             "en": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">",
             "zhHans": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">"
         },
         "revert": false
     },
-    "f*ck you": {
+    "f*ckyou": {
         "con": {
             "en": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">",
             "zhHans": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">"
         },
         "revert": false
     },
-    "f**k you": {
+    "f**kyou": {
         "con": {
             "en": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">",
             "zhHans": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">"
         },
         "revert": false
     },
-    "f*** you": {
+    "f***you": {
         "con": {
             "en": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">",
             "zhHans": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">"
@@ -524,49 +482,49 @@
         },
         "revert": false
     },
-    "roaring knight": {
+    "roaringknight": {
         "con": {
             "en": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>",
             "zhHans": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>"
         },
         "revert": false
     },
-    "the roaring knight": {
+    "theroaringknight": {
         "con": {
             "en": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>",
             "zhHans": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>"
         },
         "revert": false
     },
-    "roaring fraud": {
+    "roaringfraud": {
         "con": {
             "en": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>",
             "zhHans": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>"
         },
         "revert": false
     },
-    "the roaring fraud": {
+    "theroaringfraud": {
         "con": {
             "en": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>",
             "zhHans": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>"
         },
         "revert": false
     },
-    "rory nite": {
+    "rorynite": {
         "con": {
             "en": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>",
             "zhHans": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>"
         },
         "revert": false
     },
-    "kaizo knight": {
+    "kaizoknight": {
         "con": {
             "en": "<img src='img/emoji/eyes.png' width='24'/> We're doomed.",
             "zhHans": "<img src='img/emoji/eyes.png' width='24'/> 完了。"
         },
         "revert": false
     },
-    "the kaizo knight": {
+    "thekaizoknight": {
         "con": {
             "en": "<img src='img/emoji/eyes.png' width='24'/> We're doomed.",
             "zhHans": "<img src='img/emoji/eyes.png' width='24'/> 完了。"
@@ -594,7 +552,7 @@
         },
         "revert": false
     },
-    "the roaring": {
+    "theroaring": {
         "con": {
             "en": "<img src='img/emoji/eyes.png' width='24'/> The Roaring <img src='img/emoji/eyes.png' width='24'/>",
             "zhHans": "<img src='img/emoji/eyes.png' width='24'/> 呼啸来了 <img src='img/emoji/eyes.png' width='24'/>"
@@ -608,7 +566,7 @@
         },
         "revert": false
     },
-    "hatsune miku": {
+    "hatsunemiku": {
         "con": {
             "en": "Your local virtual singer.",
             "zhHans": "歌姬都来了——"
@@ -622,7 +580,7 @@
         },
         "revert": false
     },
-    "kasane teto": {
+    "kasaneteto": {
         "con": {
             "en": "Your local virtual singer.",
             "zhHans": "歌姬都来了——"
@@ -678,13 +636,6 @@
         },
         "revert":false
     },
-    "soulbound plus":{
-        "con":{
-            "en":"<strong>Triple-bombs</strong> you.",
-            "zhHans":"<strong>三重炸弹</strong>，接吗？"
-        },
-        "revert":false
-    },
     "soulboundplus":{
         "con":{
             "en":"<strong>Triple-bombs</strong> you.",
@@ -727,13 +678,6 @@
         },
         "revert":false
     },
-    "doloc town":{
-        "con":{
-            "en":"Did somebody fall her way to <strong>Doloc Town</strong>?",
-            "zhHans":"天哪，普洛缇在前往<strong>多洛可小镇</strong>的路上可遭了不少难。"
-        },
-        "revert":false
-    },
     "blackmythwukong":{
         "con":{
             "en":"In the <strong>Black Myth, Wukong</strong> never managed on his own.<br>However, with all the things you've learnt along the way, and with his power you've harnessed...<br>You'll eventually face the Heavens on his behalf, to set a revolution that rewrites everybody's fate.",
@@ -741,14 +685,7 @@
         },
         "revert":false
     },
-    "black myth wukong":{
-        "con":{
-            "en":"In the <strong>Black Myth, Wukong</strong> never managed on his own.<br>However, with all the things you've learnt along the way, and with his power you've harnessed...<br>You'll eventually face the Heavens on his behalf, to set a revolution that rewrites everybody's fate.",
-            "zhHans":"相传，有部<strong>黑神话，悟空</strong>在成佛后并没有优哉游哉，反而再一次与天庭开战。<br>虽然他没有成功，但是天命人千千万，总有一位能继承他的意志。<br>推翻天庭，解决世上所有的不公……"
-        },
-        "revert":false
-    },
-    "black myth: wukong":{
+    "blackmyth:wukong":{
         "con":{
             "en":"In the <strong>Black Myth, Wukong</strong> never managed on his own.<br>However, with all the things you've learnt along the way, and with his power you've harnessed...<br>You'll eventually face the Heavens on his behalf, to set a revolution that rewrites everybody's fate.",
             "zhHans":"相传，有部<strong>黑神话，悟空</strong>在成佛后并没有优哉游哉，反而再一次与天庭开战。<br>虽然他没有成功，但是天命人千千万，总有一位能继承他的意志。<br>推翻天庭，解决世上所有的不公……"
@@ -766,13 +703,6 @@
         "con":{
             "en":"Did you just say HoYoverse?",
             "zhHans":"！？米哈游宇宙？！"
-        },
-        "revert":false
-    },
-    "genshin impact":{
-        "con":{
-            "en":"So you play Genshin Impact too?!",
-            "zhHans":"原来你也玩《原神》？！"
         },
         "revert":false
     },
@@ -804,20 +734,6 @@
         },
         "revert":false
     },
-    "zenless zone zero":{
-        "con":{
-            "en":"Welcome, Proxy.",
-            "zhHans":"欢迎您，绳匠。"
-        },
-        "revert":false
-    },
-    "petit planet":{
-        "con":{
-            "en":"! Peak mentioned !",
-            "zhHans":"! 高质警告 !"
-        },
-        "revert":false
-    },
     "petitplanet":{
         "con":{
             "en":"! Peak mentioned !",
@@ -840,13 +756,6 @@
         "revert":false
     },
     "scarletdeath":{
-        "con":{
-            "en":"You're having a heart attack. 工工工",
-            "zhHans":"你正在有一个心脏的攻击 工工工"
-        },
-        "revert":false
-    },
-    "scarlet death":{
         "con":{
             "en":"You're having a heart attack. 工工工",
             "zhHans":"你正在有一个心脏的攻击 工工工"
@@ -895,14 +804,7 @@
         },
         "revert":false
     },
-    "miles tails prower":{
-        "con":{
-            "en":"Oh, THIS Tails.",
-            "zhHans":"哦，是这个塔尔斯。"
-        },
-        "revert":false
-    },
-    "miles \"tails\" prower":{
+    "miles\"tails\"prower":{
         "con":{
             "en":"Oh, THIS Tails.",
             "zhHans":"哦，是这个塔尔斯。"

@@ -124,13 +124,23 @@
                 }
             }
         ]
+        let keytable={
+            names:{
+                rejected:{
+                    en:"(<img src='img/icon/redx.png' width='24'> Input rejected. Try another.)",
+                    zhHans:"（<img src='img/icon/redx.png' width='24'> 拒绝写入。请另外挑一个名字。）"
+                }
+            }
+        }
         var secretNames={} //the dict has 800+ lines. I'm not going to bother integrating it into the website.
         /**
          * @param {string} name
          * Because name is a string, y'get it?
         */
         function secretDetect(name){
-            name=name.toLowerCase();
+            console.log("Received: ",name);
+            if(name==""||name==undefined||name==null)return false;
+            name=name.toLowerCase().replace(/[-_ \s]+/g,"");
             console.log("Name checking: "+name);
             if(secretNames[name]===undefined){
                 console.log("This name is anything but special...");
@@ -141,10 +151,9 @@
             const tip=document.getElementById('tip');
             tip.innerHTML=data.con[la];
             if(data.revert){
-                console.log("This name has been declined.");
+                tip.innerHTML+="<br><span style='color:red'>"+keytable.names.rejected[la]+"</span>";
                 return false;
             }
-            console.log("This name is accepted.");
             return true;
         }
         function transFlush(){
@@ -218,7 +227,7 @@
             document.getElementById('input_name').focus();
         }
         function endInput(){
-            let v=document.getElementById('input_name').value;
+            let v=document.getElementById('input_name').value.trim();
             document.getElementById("value_name").style.display="block";
             document.getElementById("input_name").style.display="none";
             if(secretDetect(v)){
