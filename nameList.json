@@ -1,0 +1,933 @@
+{
+    "miru": {
+        "con": {
+            "en": "You're not her. Pick another name, please.",
+            "zhHans": "你不是她。另外找个名字吧。"
+        },
+        "revert": true
+    },
+    "mirunovae": {
+        "con": {
+            "en": "You're not her. Pick another name, please.",
+            "zhHans": "你不是她。另外找个名字吧。"
+        },
+        "revert": true
+    },
+    "miru novae": {
+        "con": {
+            "en": "You're not her. Pick another name, please.",
+            "zhHans": "你不是她。另外找个名字吧。"
+        },
+        "revert": true
+    },
+    "miru_novae": {
+        "con": {
+            "en": "You're not her. Pick another name, please.",
+            "zhHans": "你不是她。另外找个名字吧。"
+        },
+        "revert": true
+    },
+    "creamstarlight": {
+        "con": {
+            "en": "You're not her. Pick another name, please.",
+            "zhHans": "你不是她。另外找个名字吧。"
+        },
+        "revert": true
+    },
+    "cream starlight": {
+        "con": {
+            "en": "You're not her. Pick another name, please.",
+            "zhHans": "你不是她。另外找个名字吧。"
+        },
+        "revert": true
+    },
+    "cream_starlight": {
+        "con": {
+            "en": "You're not her. Pick another name, please.",
+            "zhHans": "你不是她。另外找个名字吧。"
+        },
+        "revert": true
+    },
+    "cream": {
+        "con": {
+            "en": "Oooh, the bunny from Sonic!<br>Nice pick.",
+            "zhHans": "来自《索尼克》系列的那只小兔兔？<br>挺可爱的！"
+        },
+        "revert": false
+    },
+    "altiver": {
+        "con": {
+            "en": "Welcome back, Cleo!",
+            "zhHans": "欢迎回来，Cleo！"
+        },
+        "revert": false
+    },
+    "alt1ver": {
+        "con": {
+            "en": "Welcome back, Cleo!",
+            "zhHans": "欢迎回来，Cleo！"
+        },
+        "revert": false
+    },
+    "cleo": {
+        "con": {
+            "en": "Welcome back, Cleo!",
+            "zhHans": "欢迎回来，Cleo！"
+        },
+        "revert": false
+    },
+    "clover": {
+        "con": {
+            "en": "Which Clover are you referring to?",
+            "zhHans": "具体是哪只Clover呢……？"
+        },
+        "revert": false
+    },
+    "kris": {
+        "con": {
+            "en": "An oddly familiar name...",
+            "zhHans": "这个名字怪熟悉的……"
+        },
+        "revert": false
+    },
+    "kris dreemurr": {
+        "con": {
+            "en": "An oddly familiar name...",
+            "zhHans": "这个名字怪熟悉的……"
+        },
+        "revert": false
+    },
+    "susie": {
+        "con": {
+            "en": "An oddly familiar name...",
+            "zhHans": "这个名字怪熟悉的……"
+        },
+        "revert": false
+    },
+    "susiezilla": {
+        "con": {
+            "en": "TV Time Special.",
+            "zhHans": "特纳的电视秀上新了。"
+        },
+        "revert": false
+    },
+    "ralsei": {
+        "con": {
+            "en": "An oddly familiar name...",
+            "zhHans": "这个名字怪熟悉的……"
+        },
+        "revert": false
+    },
+    "frisk": {
+        "con": {
+            "en": "...You felt filled with determination and will.",
+            "zhHans": "……你感觉充满了决心和意志。"
+        },
+        "revert": false
+    },
+    "chara": {
+        "con": {
+            "en": "Please, don't blame them for genocidal things.",
+            "zhHans": "屠杀线是玩家亲手造成的。<br>不要拿Chara当替罪羊。"
+        },
+        "revert": false
+    },
+    "toby": {
+        "con": {
+            "en": "Annoying Dog intensifies.",
+            "zhHans": "神烦狗加剧了。"
+        },
+        "revert": false
+    },
+    "tobyfox": {
+        "con": {
+            "en": "Annoying Dog intensifies.",
+            "zhHans": "神烦狗加剧了。"
+        },
+        "revert": false
+    },
+    "toby fox": {
+        "con": {
+            "en": "Annoying Dog intensifies.",
+            "zhHans": "神烦狗加剧了。"
+        },
+        "revert": false
+    },
+    "tem": {
+        "con": {
+            "en": "hOi!",
+            "zhHans": "泥吼！"
+        },
+        "revert": false
+    },
+    "temmie": {
+        "con": {
+            "en": "hOi!",
+            "zhHans": "泥吼！"
+        },
+        "revert": false
+    },
+    "temmiechang": {
+        "con": {
+            "en": "Okay, now this is something.",
+            "zhHans": "你甚至记住了她的全名……"
+        },
+        "revert": false
+    },
+    "temmie chang": {
+        "con": {
+            "en": "Okay, now this is something.",
+            "zhHans": "你甚至记住了她的全名……"
+        },
+        "revert": false
+    },
+    "pixel": {
+        "con": {
+            "en": "The humble 1px*1px tile.",
+            "zhHans": "你屏幕上的一粒像素。"
+        },
+        "revert": false
+    },
+    "pixelcite": {
+        "con": {
+            "en": "Goated.",
+            "zhHans": "最牛的一个。"
+        },
+        "revert": false
+    },
+    "biden": {
+        "con": {
+            "en": "The end of the world as we know it.",
+            "zhHans": "众所周知，这个老爷就是世界末日。"
+        },
+        "revert": false
+    },
+    "joe biden": {
+        "con": {
+            "en": "The end of the world as we know it.",
+            "zhHans": "众所周知，这个老爷就是世界末日。"
+        },
+        "revert": false
+    },
+    "gizmo": {
+        "con": {
+            "en": "The end of the world as we know it.",
+            "zhHans": "众所周知，这个老爷就是世界末日。"
+        },
+        "revert": false
+    },
+    "gizwald": {
+        "con": {
+            "en": "The end of the world as we know it.",
+            "zhHans": "众所周知，这个老爷就是世界末日。"
+        },
+        "revert": false
+    },
+    "riversi": {
+        "con": {
+            "en": ":3",
+            "zhHans": ":3"
+        },
+        "revert": false
+    },
+    "intothewearyblue": {
+        "con": {
+            "en": ":3",
+            "zhHans": ":3"
+        },
+        "revert": false
+    },
+    "technoblade": {
+        "con": {
+            "en": "Technoblade never dies!",
+            "zhHans": "血神不死！！"
+        },
+        "revert": false
+    },
+    "cancer": {
+        "con": {
+            "en": "Screw cancer.",
+            "zhHans": "去他丫的癌症。"
+        },
+        "revert": true
+    },
+    "shayy": {
+        "con": {
+            "en": "Are you so sure?",
+            "zhHans": "你真的确定吗？"
+        },
+        "revert": true
+    },
+    "gaster": {
+        "con": {
+            "en": "<img src='img/emoji/eyes.png' width='24'/>",
+            "zhHans": "<img src='img/emoji/eyes.png' width='24'/>"
+        },
+        "revert": true
+    },
+    "greenster": {
+        "con": {
+            "en": "<img src='img/emoji/eyes.png' width='24'/>",
+            "zhHans": "<img src='img/emoji/eyes.png' width='24'/>"
+        },
+        "revert": true
+    },
+    "him": {
+        "con": {
+            "en": "<img src='img/emoji/eyes.png' width='24'/>",
+            "zhHans": "<img src='img/emoji/eyes.png' width='24'/>"
+        },
+        "revert": false
+    },
+    "experiment": {
+        "con": {
+            "en": "What? Casualties: Unknown reference??",
+            "zhHans": "原来你也玩《未知伤亡》？？"
+        },
+        "revert": false
+    },
+    "milky": {
+        "con": {
+            "en": "What? Casualties: Unknown reference??",
+            "zhHans": "原来你也玩《未知伤亡》？？"
+        },
+        "revert": false
+    },
+    "dune": {
+        "con": {
+            "en": "Sounds sci-fi.",
+            "zhHans": "听起来挺科幻的样子。"
+        },
+        "revert": false
+    },
+    "fzu": {
+        "con": {
+            "en": "Are you serious?",
+            "zhHans": "你在开玩笑么？"
+        },
+        "revert": true
+    },
+    "bnuuy": {
+        "con": {
+            "en": "bnuuy",
+            "zhHans": "兔纸"
+        },
+        "revert": false
+    },
+    "a": {
+        "con": {
+            "en": "Are you speedrunning or something?",
+            "zhHans": "住手！这不是速通！！"
+        },
+        "revert": false
+    },
+    "aaaaaa": {
+        "con": {
+            "en": "That's not very creative.",
+            "zhHans": "挺没创意的。"
+        },
+        "revert": false
+    },
+    "toriel": {
+        "con": {
+            "en": "<i>deploys jitterbugs</i>",
+            "zhHans": "Kris睡不着了。"
+        },
+        "revert": false
+    },
+    "toriel dreemurr": {
+        "con": {
+            "en": "<i>deploys jitterbugs</i>",
+            "zhHans": "Kris睡不着了。"
+        },
+        "revert": false
+    },
+    "sans": {
+        "con": {
+            "en": "Puns intensify.",
+            "zhHans": "拜托——"
+        },
+        "revert": false
+    },
+    "papyru": {
+        "con": {
+            "en": "He allowed it.",
+            "zhHans": "他准了。"
+        },
+        "revert": false
+    },
+    "papyrus": {
+        "con": {
+            "en": "He allowed it.",
+            "zhHans": "他准了。"
+        },
+        "revert": false
+    },
+    "undyne": {
+        "con": {
+            "en": "NYAAAH!!!",
+            "zhHans": "捏啊啊啊啊啊啊！！！"
+        },
+        "revert": false
+    },
+    "alphys": {
+        "con": {
+            "en": "I bet Pink would love her.",
+            "zhHans": "我赌五毛钱Pink跟她会相处得很来。"
+        },
+        "revert": false
+    },
+    "mettaton": {
+        "con": {
+            "en": "OH, YES!",
+            "zhHans": "欧~~~~~~耶——斯！"
+        },
+        "revert": false
+    },
+    "asgore": {
+        "con": {
+            "en": "Yea he kinda can be as gorey as he seems /j",
+            "zhHans": "毛茸茸好好先生？行吧。"
+        },
+        "revert": false
+    },
+    "asgore dreemurr": {
+        "con": {
+            "en": "Yea he kinda can be as gorey as he seems /j",
+            "zhHans": "毛茸茸好好先生？行吧。"
+        },
+        "revert": false
+    },
+    "flowey": {
+        "con": {
+            "en": "Flowey? Flowery? ...I'm not gotta bother with the duo.",
+            "zhHans": "Flowey？Flowery？我不想做区分了。"
+        },
+        "revert": false
+    },
+    "asriel": {
+        "con": {
+            "en": "A weeping boy? God of Hyperdeath? Both.",
+            "zhHans": "爱哭鬼？超死神？都是。"
+        },
+        "revert": false
+    },
+    "asriel dreemurr": {
+        "con": {
+            "en": "A weeping boy? God of Hyperdeath? Both.",
+            "zhHans": "爱哭鬼？超死神？都是。"
+        },
+        "revert": false
+    },
+    "gerson": {
+        "con": {
+            "en": "Gyaa ha ha!",
+            "zhHans": "补牙 补牙 补牙"
+        },
+        "revert": false
+    },
+    "gerson boom": {
+        "con": {
+            "en": "Gyaa ha ha!",
+            "zhHans": "补牙 补牙 补牙"
+        },
+        "revert": false
+    },
+    "jevil": {
+        "con": {
+            "en": "He can do anything!",
+            "zhHans": "他无所不能！"
+        },
+        "revert": false
+    },
+    "spamton": {
+        "con": {
+            "en": "[[BIG SHOT]]",
+            "zhHans": "【【大人物】】"
+        },
+        "revert": false
+    },
+    "ass": {
+        "con": {
+            "en": "Have you heard of assassins? Y'know... Ass-ass-in.",
+            "zhHans": "冷知识：刺客的英文是“assassin”。你懂的。"
+        },
+        "revert": false
+    },
+    "fuck": {
+        "con": {
+            "en": "Uhm... okay.",
+            "zhHans": "呃……行吧。"
+        },
+        "revert": false
+    },
+    "f**k": {
+        "con": {
+            "en": "Uhm... okay.",
+            "zhHans": "呃……行吧。"
+        },
+        "revert": false
+    },
+    "f*ck": {
+        "con": {
+            "en": "Uhm... okay.",
+            "zhHans": "呃……行吧。"
+        },
+        "revert": false
+    },
+    "f***": {
+        "con": {
+            "en": "Uhm... okay.",
+            "zhHans": "呃……行吧。"
+        },
+        "revert": false
+    },
+    "f*": {
+        "con": {
+            "en": "Uhm... okay.",
+            "zhHans": "呃……行吧。"
+        },
+        "revert": false
+    },
+    "fuck you": {
+        "con": {
+            "en": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">",
+            "zhHans": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">"
+        },
+        "revert": false
+    },
+    "f*ck you": {
+        "con": {
+            "en": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">",
+            "zhHans": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">"
+        },
+        "revert": false
+    },
+    "f**k you": {
+        "con": {
+            "en": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">",
+            "zhHans": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">"
+        },
+        "revert": false
+    },
+    "f*** you": {
+        "con": {
+            "en": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">",
+            "zhHans": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">"
+        },
+        "revert": false
+    },
+    "titan": {
+        "con": {
+            "en": "The Roaring is near.",
+            "zhHans": "呼啸要来了。"
+        },
+        "revert": false
+    },
+    "roaring knight": {
+        "con": {
+            "en": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>",
+            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>"
+        },
+        "revert": false
+    },
+    "the roaring knight": {
+        "con": {
+            "en": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>",
+            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>"
+        },
+        "revert": false
+    },
+    "roaring fraud": {
+        "con": {
+            "en": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>",
+            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>"
+        },
+        "revert": false
+    },
+    "the roaring fraud": {
+        "con": {
+            "en": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>",
+            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>"
+        },
+        "revert": false
+    },
+    "rory nite": {
+        "con": {
+            "en": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>",
+            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>"
+        },
+        "revert": false
+    },
+    "kaizo knight": {
+        "con": {
+            "en": "<img src='img/emoji/eyes.png' width='24'/> We're doomed.",
+            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> 完了。"
+        },
+        "revert": false
+    },
+    "the kaizo knight": {
+        "con": {
+            "en": "<img src='img/emoji/eyes.png' width='24'/> We're doomed.",
+            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> 完了。"
+        },
+        "revert": false
+    },
+    "kaizo": {
+        "con": {
+            "en": "<img src='img/emoji/eyes.png' width='24'/> We're doomed.",
+            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> 完了。"
+        },
+        "revert": false
+    },
+    "knight": {
+        "con": {
+            "en": "Which knight?",
+            "zhHans": "哪位骑士？"
+        },
+        "revert": false
+    },
+    "roaring": {
+        "con": {
+            "en": "Every creature can roar. Specify.",
+            "zhHans": "是个生物都能吼。可以请你详细点吗？"
+        },
+        "revert": false
+    },
+    "the roaring": {
+        "con": {
+            "en": "<img src='img/emoji/eyes.png' width='24'/> The Roaring <img src='img/emoji/eyes.png' width='24'/>",
+            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> 呼啸来了 <img src='img/emoji/eyes.png' width='24'/>"
+        },
+        "revert": false
+    },
+    "miku": {
+        "con": {
+            "en": "Your local virtual singer.",
+            "zhHans": "歌姬都来了——"
+        },
+        "revert": false
+    },
+    "hatsune miku": {
+        "con": {
+            "en": "Your local virtual singer.",
+            "zhHans": "歌姬都来了——"
+        },
+        "revert": false
+    },
+    "teto": {
+        "con": {
+            "en": "Your local virtual singer.",
+            "zhHans": "歌姬都来了——"
+        },
+        "revert": false
+    },
+    "kasane teto": {
+        "con": {
+            "en": "Your local virtual singer.",
+            "zhHans": "歌姬都来了——"
+        },
+        "revert": false
+    },
+    "phigros": {
+        "con": {
+            "en": "Developed by Pigeon Games. Peak music. Peak plot. Try it out.",
+            "zhHans": "鸽游出品，音乐牛X，剧情牛X，建议试试"
+        },
+        "revert": false
+    },
+    "oof":{
+        "con":{
+            "en":"Oof!",
+            "zhHans":"OOF"
+        },
+        "revert":false
+    },
+    "will":{
+        "con":{
+            "en":"Monochrome flower still. We should color them soon.",
+            "zhHans":"仍是一朵灰色的花。也许该给ta上色了。"
+        },
+        "revert":false
+    },
+    "eggnog":{
+        "con":{
+            "en":"What eggnog?",
+            "zhHans":"哪种蛋酒？"
+        },
+        "revert":false
+    },
+    "dally":{
+        "con":{
+            "en":"The photographer.",
+            "zhHans":"小摄影师。"
+        },
+        "revert":false
+    },
+    "subliminal":{
+        "con":{
+            "en":"Yes, everything is going to get <strong>subliminal</strong> soon.",
+            "zhHans":"是的，我们过一会儿就要<strong>深潜意渊</strong>了。"
+        },
+        "revert":false
+    },
+    "soulbound":{
+        "con":{
+            "en":"Aren't we already <strong>soul-bound</strong>?",
+            "zhHans":"我们不是已经有<strong>灵魂羁绊</strong>了吗？"
+        },
+        "revert":false
+    },
+    "soulbound plus":{
+        "con":{
+            "en":"<strong>Triple-bombs</strong> you.",
+            "zhHans":"<strong>三重炸弹</strong>，接吗？"
+        },
+        "revert":false
+    },
+    "soulboundplus":{
+        "con":{
+            "en":"<strong>Triple-bombs</strong> you.",
+            "zhHans":"<strong>三重炸弹</strong>，接吗？"
+        },
+        "revert":false
+    },
+    "unbound":{
+        "con":{
+            "en":"Let's get <strong>unbound</strong> and explore extraterrestrial planets!",
+            "zhHans":"对抗<strong>熵</strong>增，迈向宇宙。"
+        },
+        "revert":false
+    },
+    "deceasedcraft":{
+        "con":{
+            "en":"We will not let the <strong>deceased craft</strong> their way into our base!",
+            "zhHans":"<strong>亡者世界</strong>还是有点凶险了……"
+        },
+        "revert":false
+    },
+    "minecraft":{
+        "con":{
+            "en":"First we mine, then we craft. Let's <strong>Minecraft</strong>!",
+            "zhHans":"要创造，就得先挖矿。我们一起靠创造和挖矿<strong>当个创世神</strong>吧！"
+        },
+        "revert":false
+    },
+    "minceraft":{
+        "con":{
+            "en":"First we mine, then we craft. Let's <strong>Minecraft</strong>!",
+            "zhHans":"要创造，就得先挖矿。我们一起靠创造和挖矿<strong>当个创世神</strong>吧！"
+        },
+        "revert":false
+    },
+    "doloctown":{
+        "con":{
+            "en":"Did somebody fall her way to <strong>Doloc Town</strong>?",
+            "zhHans":"天哪，普洛缇在前往<strong>多洛可小镇</strong>的路上可遭了不少难。"
+        },
+        "revert":false
+    },
+    "doloc town":{
+        "con":{
+            "en":"Did somebody fall her way to <strong>Doloc Town</strong>?",
+            "zhHans":"天哪，普洛缇在前往<strong>多洛可小镇</strong>的路上可遭了不少难。"
+        },
+        "revert":false
+    },
+    "blackmythwukong":{
+        "con":{
+            "en":"In the <strong>Black Myth, Wukong</strong> never managed on his own.<br>However, with all the things you've learnt along the way, and with his power you've harnessed...<br>You'll eventually face the Heavens on his behalf, to set a revolution that rewrites everybody's fate.",
+            "zhHans":"相传，有部<strong>黑神话，悟空</strong>在成佛后并没有优哉游哉，反而再一次与天庭开战。<br>虽然他没有成功，但是天命人千千万，总有一位能继承他的意志。<br>推翻天庭，解决世上所有的不公……"
+        },
+        "revert":false
+    },
+    "black myth wukong":{
+        "con":{
+            "en":"In the <strong>Black Myth, Wukong</strong> never managed on his own.<br>However, with all the things you've learnt along the way, and with his power you've harnessed...<br>You'll eventually face the Heavens on his behalf, to set a revolution that rewrites everybody's fate.",
+            "zhHans":"相传，有部<strong>黑神话，悟空</strong>在成佛后并没有优哉游哉，反而再一次与天庭开战。<br>虽然他没有成功，但是天命人千千万，总有一位能继承他的意志。<br>推翻天庭，解决世上所有的不公……"
+        },
+        "revert":false
+    },
+    "black myth: wukong":{
+        "con":{
+            "en":"In the <strong>Black Myth, Wukong</strong> never managed on his own.<br>However, with all the things you've learnt along the way, and with his power you've harnessed...<br>You'll eventually face the Heavens on his behalf, to set a revolution that rewrites everybody's fate.",
+            "zhHans":"相传，有部<strong>黑神话，悟空</strong>在成佛后并没有优哉游哉，反而再一次与天庭开战。<br>虽然他没有成功，但是天命人千千万，总有一位能继承他的意志。<br>推翻天庭，解决世上所有的不公……"
+        },
+        "revert":false
+    },
+    "mihoyo":{
+        "con":{
+            "en":"Did you just say miHoyo?",
+            "zhHans":"！？米哈游？！"
+        },
+        "revert":false
+    },
+    "hoyoverse":{
+        "con":{
+            "en":"Did you just say HoYoverse?",
+            "zhHans":"！？米哈游宇宙？！"
+        },
+        "revert":false
+    },
+    "genshin impact":{
+        "con":{
+            "en":"So you play Genshin Impact too?!",
+            "zhHans":"原来你也玩《原神》？！"
+        },
+        "revert":false
+    },
+    "genshinimpact":{
+        "con":{
+            "en":"So you play Genshin Impact too?!",
+            "zhHans":"原来你也玩《原神》？！"
+        },
+        "revert":false
+    },
+    "genshin":{
+        "con":{
+            "en":"So you play Genshin Impact too?!",
+            "zhHans":"原来你也玩《原神》？！"
+        },
+        "revert":false
+    },
+    "zzz":{
+        "con":{
+            "en":"Either you're sleeping or you really like Zenless Zone Zero.",
+            "zhHans":"要么你在睡觉，要么你想《绝区零》想疯了。"
+        },
+        "revert":false
+    },
+    "zenlesszonezero":{
+        "con":{
+            "en":"Welcome, Proxy.",
+            "zhHans":"欢迎您，绳匠。"
+        },
+        "revert":false
+    },
+    "zenless zone zero":{
+        "con":{
+            "en":"Welcome, Proxy.",
+            "zhHans":"欢迎您，绳匠。"
+        },
+        "revert":false
+    },
+    "petit planet":{
+        "con":{
+            "en":"! Peak mentioned !",
+            "zhHans":"! 高质警告 !"
+        },
+        "revert":false
+    },
+    "petitplanet":{
+        "con":{
+            "en":"! Peak mentioned !",
+            "zhHans":"! 高质警告 !"
+        },
+        "revert":false
+    },
+    "vividstasis":{
+        "con":{
+            "en":"Follow Saturday through her adventures.",
+            "zhHans":"星期六挺忙的。（双关）"
+        },
+        "revert":false
+    },
+    "vivid/stasis":{
+        "con":{
+            "en":"Follow Saturday through her adventures.",
+            "zhHans":"星期六挺忙的。（双关）"
+        },
+        "revert":false
+    },
+    "scarletdeath":{
+        "con":{
+            "en":"You're having a heart attack. 工工工",
+            "zhHans":"你正在有一个心脏的攻击 工工工"
+        },
+        "revert":false
+    },
+    "scarlet death":{
+        "con":{
+            "en":"You're having a heart attack. 工工工",
+            "zhHans":"你正在有一个心脏的攻击 工工工"
+        },
+        "revert":false
+    },
+    "sega":{
+        "con":{
+            "en":"SEEHHHH GAAAAAAAAAA",
+            "zhHans":"塞——嘎——"
+        },
+        "revert":false
+    },
+    "error":{
+        "con":{
+            "en":"<span style='color:red'>Uncaught Error: NullReference</span>",
+            "zhHans":"<span style='color:red'>Uncaught Error: NullReference</span>"
+        },
+        "revert":true
+    },
+    "ink":{
+        "con":{
+            "en":"Huh... where's the doodleverse then?",
+            "zhHans":"涂鸦宇宙在哪呢？"
+        },
+        "revert":false
+    },
+    "sonic":{
+        "con":{
+            "en":"The fastest being alive!",
+            "zhHans":"音速小子的称号不是白来的。"
+        },
+        "revert":false
+    },
+    "tails":{
+        "con":{
+            "en":"Whose tails?",
+            "zhHans":"谁又遮不住尾巴了？"
+        },
+        "revert":false
+    },
+    "milestailsprower":{
+        "con":{
+            "en":"Oh, THIS Tails.",
+            "zhHans":"哦，是这个塔尔斯。"
+        },
+        "revert":false
+    },
+    "miles tails prower":{
+        "con":{
+            "en":"Oh, THIS Tails.",
+            "zhHans":"哦，是这个塔尔斯。"
+        },
+        "revert":false
+    },
+    "miles \"tails\" prower":{
+        "con":{
+            "en":"Oh, THIS Tails.",
+            "zhHans":"哦，是这个塔尔斯。"
+        },
+        "revert":false
+    },
+    "knucklehead":{
+        "con":{
+            "en":"An echidna would like to file a complaint",
+            "zhHans":"纳克想杀人.jpg"
+        },
+        "revert":false
+    },
+    "knux":{
+        "con":{
+            "en":"Now with Knuckles the Echidna!",
+            "zhHans":"索3&K"
+        },
+        "revert":false
+    },
+    "bavaroa":{
+        "con":{
+            "en":"君の涙もいつかバニラに変わるよ",
+            "zhHans":"君の涙もいつかバニラに変わるよ"
+        },
+        "revert":false
+    }
+}

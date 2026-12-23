@@ -42,7 +42,7 @@
             const c=document.getElementById('menu');
             const cc=document.getElementById('menuCN');
             var yourname=localStorage.getItem('name');
-            if(yourname=='' || yourname==null){
+            if(yourname=='' || yourname==null || yourname==undefined){
                 c.innerHTML=c.innerHTML+'<p>You got the Egg.</p>'
                 cc.innerHTML=cc.innerHTML+'<p>你得到了蛋。</p>'
             }else{

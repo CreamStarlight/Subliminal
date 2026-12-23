@@ -45,29 +45,43 @@
     <div class="content" id="content" style="user-select: none;">
         <h1 class="centered" id="title">STATISTICS</h1>
         <div class="centered text-left" style="display: flex; flex-direction: column;">
-            <div style="display: flex; flex-direction: row; margin: 8px 0px;">
+            <div style="display: flex; flex-direction: row; margin: 8px 0px;" id="row_name">
                 <div style="width: 200px;" id="stat_name">You're known as</div>
                 <div style="width: 300px; text-align: right;" id="value_name"></div>
                 <input style="text-align: right;width:300px;display:none;" type="text" id="input_name" placeholder="Tell us your name?" onblur="endInput();"/>
             </div>
-            <div style="display: flex; flex-direction: row; margin: 8px 0px;">
-                <div style="width: 200px;" id="stat_egg">Eggs</div>
-                <div style="width: 300px; text-align: right;" id="value_egg">0</div>
+            <div style="display: flex; flex-direction: row; margin: 8px 0px;" id="row_egg">
+                <div style="width: 400px;" id="stat_egg">Eggs</div>
+                <div style="width: 100px; text-align: right;" id="value_egg">0</div>
+            </div>
+            <div style="display: flex; flex-direction: row; margin: 8px 0px;" id="row_hard2wait">
+                <div style="width: 400px;" id="stat_hard2wait">Patience breaks</div>
+                <div style="width: 100px; text-align: right;" id="value_hard2wait">0</div>
             </div>
         </div>
+        <p class="centered" style="opacity:0.5" id="tip">Something is loading.</p>
     </div>
     
     <script>
+        var cachedName=""
         var statTable={
             egg:{
                 type:'int',
                 val: 0,
-                def: 0
+                def: 0,
+                hidden: false
             },
             name:{
                 type:'str',
                 val: "",
-                def: "<span style='filter: opacity(50%);'>what is your name anyway?</span>"
+                def: "<span style='filter: opacity(50%);'>what is your name anyway?</span>",
+                hidden: false
+            },
+            hard2wait:{
+                type:'int',
+                val: 0,
+                def: 0,
+                hidden: true
             }
         }
         let transtable=[
@@ -101,10 +115,40 @@
                 cond:function(){
                     return (statTable.name.val==statTable.name.def);
                 }
+            },
+            {
+                id:'stat_hard2wait',
+                con:{
+                    en:"Patience-breaks",
+                    zhHans:"耐心消耗殆尽次数"
+                }
             }
         ]
+        var secretNames={} //the dict has 800+ lines. I'm not going to bother integrating it into the website.
+        /**
+         * @param {string} name
+         * Because name is a string, y'get it?
+        */
+        function secretDetect(name){
+            name=name.toLowerCase();
+            console.log("Name checking: "+name);
+            if(secretNames[name]===undefined){
+                console.log("This name is anything but special...");
+                return true;
+            }
+            const la=localStorage.getItem('language')||'en';
+            const data=secretNames[name];
+            const tip=document.getElementById('tip');
+            tip.innerHTML=data.con[la];
+            if(data.revert){
+                console.log("This name has been declined.");
+                return false;
+            }
+            console.log("This name is accepted.");
+            return true;
+        }
         function transFlush(){
-            const la=localStorage.getItem('language')
+            const la=localStorage.getItem('language')||'en';
             transtable.forEach(elem => {
                 if(elem.cond!=null){
                     if(elem.cond()){
@@ -159,9 +203,13 @@
         function updateStat(){
             for(let stat in statTable){
                 document.getElementById('value_'+stat).innerHTML=statTable[stat].val;
+                if(statTable[stat].hidden && (statTable[stat].val==statTable[stat].def)){
+                    document.getElementById('row_'+stat).style.display='none';
+                }
             }
         }
         function startInput(){
+            cachedName=statTable.name.val;
             if(statTable.name.val!=statTable.name.def){
                 document.getElementById("input_name").value=statTable.name.val;
             }
@@ -171,11 +219,24 @@
         }
         function endInput(){
             let v=document.getElementById('input_name').value;
-            localStorage.setItem('name',v);
             document.getElementById("value_name").style.display="block";
             document.getElementById("input_name").style.display="none";
-            statTable.name.val=v;
-            updateStat();
+            if(secretDetect(v)){
+                localStorage.setItem('name',v);
+                statTable.name.val=v;
+                updateStat();
+            }
+        }
+        async function readList(){
+            try{
+                const resp=await fetch("nameList.json").then(resp=>resp.json()).then(data=>{
+                    secretNames=data;
+                    document.getElementById('tip').innerHTML='';
+                }).catch(error=>console.log("Something went wrong... ",error));
+            }catch(e){
+                console.error("Somehow, reading failed. ",e);
+            }
+            return;
         }
         document.getElementById("value_name").addEventListener("click",startInput);
         document.getElementById("input_name").addEventListener("keydown", function(event) {
@@ -183,6 +244,7 @@
                 endInput();
             }
         });
+        readList();
         getStat();
         updateStat();
         transFlush();

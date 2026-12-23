@@ -40,6 +40,10 @@ var transTable={
         loadFile:{
             en:"(Fetching item content...)",
             zhHans:"（正在读取物品内容……）"
+        },
+        notloaded:{
+            en:"(...Markdown parser isn't loaded. Please check your network and then refresh.)",
+            zhHans:"（Markdown解释器未能加载。检查一下网络，然后刷新吧？）"
         }
     },
     curRead:{
@@ -77,6 +81,16 @@ var transTable={
     readTip:{
         en:'Tip: If the content window cannot display the full content, try scrolling.',
         zhHans:'提示：物品内容显示不全的话可以试试用鼠标滚动！'
+    },
+    progTip:{
+        tip:{
+            en:'Collection Progress',
+            zhHans:'收藏进度'
+        },
+        indeterminate:{
+            en:'Indeterminate',
+            zhHans:'未定'
+        }
     }
 }
 
@@ -114,6 +128,14 @@ var keys=[
     {
         id: "tip",
         key: transTable.readTip
+    },
+    {
+        id: "progTip",
+        key: transTable.progTip.tip
+    },
+    {
+        id: "progressed",
+        key: transTable.progTip.indeterminate
     }
 ]
 
@@ -126,16 +148,34 @@ function transFlush(){
 }
 
 var categoryDisp={
-    all:function(c){
-        return true;
+    all:{
+        func:function(c){
+            return true;
+        },
+        lang:{
+            en:'All',
+            zhHans:'全部'
+        }
     },
-    literature:function(c){
-        if(c=="literature")return true;
-        return false;
+    literature:{
+        func:function(c){
+            if(c=="literature")return true;
+            return false;
+        },
+        lang:{
+            en:'Literature',
+            zhHans:'文学'
+        }
     },
-    debug:function(c){
-        if(c=="debug")return true;
-        return false;
+    debug:{
+        func:function(c){
+            if(c=="debug")return true;
+            return false;
+        },
+        lang:{
+            en:'Debug',
+            zhHans:'调试'
+        }
     }
 }
 
@@ -162,7 +202,12 @@ async function showFile(name, auth, filename){
     }
     const file = (await resp.text()).replaceAll('\r\n', '\n').replaceAll('\r', '\n');
     
-    let content=marked.parse(file);
+    let content="";
+    try{
+        content=marked.parse(file);
+    }catch(e){
+        waiting.innerHTML=`<span style='color: yellow'>${transTable.contTip.notloaded[lang]}</span>`;
+    }
     window.innerHTML=content;
     waiting.innerHTML="";
     
@@ -237,13 +282,13 @@ function buildFilter(){
     for(let category in categoryDisp){
         let button=document.createElement("span");
         button.className="category interact";
-        button.textContent=category;
+        button.textContent=categoryDisp[category].lang[lang];
         button.addEventListener("click",()=>{
             var i=0;
             archiveData.forEach(e=>{
                 const itemInstance=document.getElementById("item_"+e.filename);
                 const itemCategory=e.category;
-                if(categoryDisp[category](itemCategory)){
+                if(categoryDisp[category].func(itemCategory)){
                     itemInstance.style.display="block";
                     i=i+1;
                 }else{
