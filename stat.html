@@ -59,7 +59,7 @@
                 <div style="width: 100px; text-align: right;" id="value_hard2wait">0</div>
             </div>
         </div>
-        <p class="centered" style="opacity:0.5" id="tip">Something is loading.</p>
+        <p class="centered" style="opacity:0.5" id="tip">...</p>
     </div>
     
     <script>
@@ -140,11 +140,15 @@
         function secretDetect(name){
             console.log("Received: ",name);
             if(name==""||name==undefined||name==null)return false;
-            name=name.toLowerCase().replace(/[-_ \s]+/g,"");
+            name=name.toLowerCase().replace(/[-_ .\s]+/g,"");
             console.log("Name checking: "+name);
             if(secretNames[name]===undefined){
                 console.log("This name is anything but special...");
                 return true;
+            }
+            if(secretNames[name].redirect!=undefined){
+                name=secretNames[name].redirect;
+                console.log("The name is an alias. Redirected to: ",name);
             }
             const la=localStorage.getItem('language')||'en';
             const data=secretNames[name];

@@ -7,18 +7,10 @@
         "revert": true
     },
     "mirunovae": {
-        "con": {
-            "en": "You're not her. Pick another name, please.",
-            "zhHans": "你不是她。另外找个名字吧。"
-        },
-        "revert": true
+        "redirect":"miru"
     },
     "creamstarlight": {
-        "con": {
-            "en": "You're not her. Pick another name, please.",
-            "zhHans": "你不是她。另外找个名字吧。"
-        },
-        "revert": true
+        "redirect":"miru"
     },
     "cream": {
         "con": {
@@ -112,11 +104,7 @@
         "revert": false
     },
     "tobyfox": {
-        "con": {
-            "en": "Annoying Dog intensifies.",
-            "zhHans": "神烦狗加剧了。"
-        },
-        "revert": false
+        "redirect":"toby"
     },
     "tem": {
         "con": {
@@ -126,11 +114,7 @@
         "revert": false
     },
     "temmie": {
-        "con": {
-            "en": "hOi!",
-            "zhHans": "泥吼！"
-        },
-        "revert": false
+        "redirect":"tem"
     },
     "temmiechang": {
         "con": {
@@ -161,25 +145,13 @@
         "revert": false
     },
     "joebiden": {
-        "con": {
-            "en": "The end of the world as we know it.",
-            "zhHans": "众所周知，这个老爷就是世界末日。"
-        },
-        "revert": false
+        "redirect":"biden"
     },
     "gizmo": {
-        "con": {
-            "en": "The end of the world as we know it.",
-            "zhHans": "众所周知，这个老爷就是世界末日。"
-        },
-        "revert": false
+        "redirect":"biden"
     },
     "gizwald": {
-        "con": {
-            "en": "The end of the world as we know it.",
-            "zhHans": "众所周知，这个老爷就是世界末日。"
-        },
-        "revert": false
+        "redirect":"biden"
     },
     "riversi": {
         "con": {
@@ -189,11 +161,13 @@
         "revert": false
     },
     "intothewearyblue": {
-        "con": {
-            "en": ":3",
-            "zhHans": ":3"
-        },
-        "revert": false
+        "redirect":"riversi"
+    },
+    "neveslush": {
+        "redirect":"riversi"
+    },
+    "riv":{
+        "redirect":"riversi"
     },
     "technoblade": {
         "con": {
@@ -224,11 +198,7 @@
         "revert": true
     },
     "greenster": {
-        "con": {
-            "en": "<img src='img/emoji/eyes.png' width='24'/>",
-            "zhHans": "<img src='img/emoji/eyes.png' width='24'/>"
-        },
-        "revert": true
+        "redirect":"gaster"
     },
     "him": {
         "con": {
@@ -294,11 +264,7 @@
         "revert": false
     },
     "torieldreemurr": {
-        "con": {
-            "en": "<i>deploys jitterbugs</i>",
-            "zhHans": "Kris睡不着了。"
-        },
-        "revert": false
+        "redirect":"toriel"
     },
     "sans": {
         "con": {
@@ -342,6 +308,9 @@
         },
         "revert": false
     },
+    "mtt":{
+        "redirect":"mettaton"
+    },
     "asgore": {
         "con": {
             "en": "Yea he kinda can be as gorey as he seems /j",
@@ -350,11 +319,7 @@
         "revert": false
     },
     "asgoredreemurr": {
-        "con": {
-            "en": "Yea he kinda can be as gorey as he seems /j",
-            "zhHans": "毛茸茸好好先生？行吧。"
-        },
-        "revert": false
+        "redirect":"asgore"
     },
     "flowey": {
         "con": {
@@ -371,11 +336,7 @@
         "revert": false
     },
     "asrieldreemurr": {
-        "con": {
-            "en": "A weeping boy? God of Hyperdeath? Both.",
-            "zhHans": "爱哭鬼？超死神？都是。"
-        },
-        "revert": false
+        "redirect":"asriel"
     },
     "gerson": {
         "con": {
@@ -385,11 +346,7 @@
         "revert": false
     },
     "gersonboom": {
-        "con": {
-            "en": "Gyaa ha ha!",
-            "zhHans": "补牙 补牙 补牙"
-        },
-        "revert": false
+        "redirect":"gerson"
     },
     "jevil": {
         "con": {
@@ -404,6 +361,9 @@
             "zhHans": "【【大人物】】"
         },
         "revert": false
+    },
+    "spamtongspamton":{
+        "redirect":"spamton"
     },
     "ass": {
         "con": {
@@ -420,32 +380,16 @@
         "revert": false
     },
     "f**k": {
-        "con": {
-            "en": "Uhm... okay.",
-            "zhHans": "呃……行吧。"
-        },
-        "revert": false
+        "redirect":"fuck"
     },
     "f*ck": {
-        "con": {
-            "en": "Uhm... okay.",
-            "zhHans": "呃……行吧。"
-        },
-        "revert": false
+        "redirect":"fuck"
     },
     "f***": {
-        "con": {
-            "en": "Uhm... okay.",
-            "zhHans": "呃……行吧。"
-        },
-        "revert": false
+        "redirect":"fuck"
     },
     "f*": {
-        "con": {
-            "en": "Uhm... okay.",
-            "zhHans": "呃……行吧。"
-        },
-        "revert": false
+        "redirect":"fuck"
     },
     "fuckyou": {
         "con": {
@@ -455,25 +399,13 @@
         "revert": false
     },
     "f*ckyou": {
-        "con": {
-            "en": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">",
-            "zhHans": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">"
-        },
-        "revert": false
+        "redirect":"fuckyou"
     },
     "f**kyou": {
-        "con": {
-            "en": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">",
-            "zhHans": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">"
-        },
-        "revert": false
+        "redirect":"fuckyou"
     },
     "f***you": {
-        "con": {
-            "en": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">",
-            "zhHans": "<img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\"><img src=\"img/emoji/sob.png\" width=\"24\">"
-        },
-        "revert": false
+        "redirect":"fuckyou"
     },
     "titan": {
         "con": {
@@ -490,32 +422,16 @@
         "revert": false
     },
     "theroaringknight": {
-        "con": {
-            "en": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>",
-            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>"
-        },
-        "revert": false
+        "redirect":"roaringknight"
     },
     "roaringfraud": {
-        "con": {
-            "en": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>",
-            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>"
-        },
-        "revert": false
+        "redirect":"roaringknight"
     },
     "theroaringfraud": {
-        "con": {
-            "en": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>",
-            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>"
-        },
-        "revert": false
+        "redirect":"roaringknight"
     },
     "rorynite": {
-        "con": {
-            "en": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>",
-            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> <span style='color:red'>Swoon</span>"
-        },
-        "revert": false
+        "redirect":"roaringknight"
     },
     "kaizoknight": {
         "con": {
@@ -525,18 +441,10 @@
         "revert": false
     },
     "thekaizoknight": {
-        "con": {
-            "en": "<img src='img/emoji/eyes.png' width='24'/> We're doomed.",
-            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> 完了。"
-        },
-        "revert": false
+        "redirect":"kaizoknight"
     },
     "kaizo": {
-        "con": {
-            "en": "<img src='img/emoji/eyes.png' width='24'/> We're doomed.",
-            "zhHans": "<img src='img/emoji/eyes.png' width='24'/> 完了。"
-        },
-        "revert": false
+        "redirect":"kaizoknight"
     },
     "knight": {
         "con": {
@@ -567,11 +475,7 @@
         "revert": false
     },
     "hatsunemiku": {
-        "con": {
-            "en": "Your local virtual singer.",
-            "zhHans": "歌姬都来了——"
-        },
-        "revert": false
+        "redirect":"miku"
     },
     "teto": {
         "con": {
@@ -581,11 +485,7 @@
         "revert": false
     },
     "kasaneteto": {
-        "con": {
-            "en": "Your local virtual singer.",
-            "zhHans": "歌姬都来了——"
-        },
-        "revert": false
+        "redirect":"teto"
     },
     "phigros": {
         "con": {
@@ -665,11 +565,7 @@
         "revert":false
     },
     "minceraft":{
-        "con":{
-            "en":"First we mine, then we craft. Let's <strong>Minecraft</strong>!",
-            "zhHans":"要创造，就得先挖矿。我们一起靠创造和挖矿<strong>当个创世神</strong>吧！"
-        },
-        "revert":false
+        "redirect":"minecraft"
     },
     "doloctown":{
         "con":{
@@ -686,11 +582,7 @@
         "revert":false
     },
     "blackmyth:wukong":{
-        "con":{
-            "en":"In the <strong>Black Myth, Wukong</strong> never managed on his own.<br>However, with all the things you've learnt along the way, and with his power you've harnessed...<br>You'll eventually face the Heavens on his behalf, to set a revolution that rewrites everybody's fate.",
-            "zhHans":"相传，有部<strong>黑神话，悟空</strong>在成佛后并没有优哉游哉，反而再一次与天庭开战。<br>虽然他没有成功，但是天命人千千万，总有一位能继承他的意志。<br>推翻天庭，解决世上所有的不公……"
-        },
-        "revert":false
+        "redirect":"blackmythwukong"
     },
     "mihoyo":{
         "con":{
@@ -714,11 +606,7 @@
         "revert":false
     },
     "genshin":{
-        "con":{
-            "en":"So you play Genshin Impact too?!",
-            "zhHans":"原来你也玩《原神》？！"
-        },
-        "revert":false
+        "redirect":"genshinimpact"
     },
     "zzz":{
         "con":{
@@ -749,11 +637,7 @@
         "revert":false
     },
     "vivid/stasis":{
-        "con":{
-            "en":"Follow Saturday through her adventures.",
-            "zhHans":"星期六挺忙的。（双关）"
-        },
-        "revert":false
+        "redirect":"vividstasis"
     },
     "scarletdeath":{
         "con":{
@@ -805,11 +689,7 @@
         "revert":false
     },
     "miles\"tails\"prower":{
-        "con":{
-            "en":"Oh, THIS Tails.",
-            "zhHans":"哦，是这个塔尔斯。"
-        },
-        "revert":false
+        "redirect":"milestailsprower"
     },
     "knucklehead":{
         "con":{
@@ -829,6 +709,158 @@
         "con":{
             "en":"君の涙もいつかバニラに変わるよ",
             "zhHans":"君の涙もいつかバニラに変わるよ"
+        },
+        "revert":false
+    },
+    "goog":{
+        "con":{
+            "en":"...why.",
+            "zhHans":"……为什么。"
+        },
+        "revert":true
+    },
+    "goose":{
+        "con":{
+            "en":"Untitled Goose Game",
+            "zhHans":"无名大鹅"
+        },
+        "revert":false
+    },
+    "gooose":{
+        "con":{
+            "en":"OH SHI- <i>Defeated in confetti</i>",
+            "zhHans":"卧ca——<i>被轰一身彩纸</i>"
+        },
+        "revert":false
+    },
+    "ashley":{
+        "con":{
+            "en":"Welcome back, Ashley!",
+            "zhHans":"欢迎回来，Ashley！"
+        },
+        "revert":false
+    },
+    "ashleylod":{
+        "redirect":"ashley"
+    },
+    "ashleyladyofdairy":{
+        "redirect":"ashley"
+    },
+    "ladyofdairy":{
+        "redirect":"ashley"
+    },
+    "sophia":{
+        "redirect":"ashley"
+    },
+    "salem":{
+        "con":{
+            "en":"Welcome back, Sansy!",
+            "zhHans":"欢迎回来，Sansy！"
+        },
+        "revert":false
+    },
+    "lazyskeleton9":{
+        "redirect":"salem"
+    },
+    "ninjamonkey":{
+        "con":{
+            "en":"Welcome back, Ribbon!",
+            "zhHans":"欢迎回来，Ribbon！"
+        },
+        "revert":false
+    },
+    "ninjamonkey548":{
+        "redirect":"ninjamonkey"
+    },
+    "ribbon":{
+        "redirect":"ninjamonkey"
+    },
+    "helena":{
+        "redirect":"ninjamonkey"
+    },
+    "nintendo":{
+        "con":{
+            "en":"I do not want to get a DMCA. Please.",
+            "zhHans":"我可不想收律师函。求你了。"
+        },
+        "revert":true
+    },
+    "rodrigo":{
+        "con":{
+            "en":"Welcome back, Rodrigo!",
+            "zhHans":"欢迎回来，Rodrigo！"
+        },
+        "revert":false
+    },
+    "rodrigo2202":{
+        "redirect":"rodrigo"
+    },
+    "flowery":{
+        "con":{
+            "en":"...why jarona.",
+            "zhHans":"……为什么非要给我jarona。"
+        },
+        "revert":true
+    },
+    "file":{
+        "con":{
+            "en":"Specify file type.",
+            "zhHans":"请指明文件类型。"
+        },
+        "revert":false
+    },
+    "unsupportedfiletype":{
+        "con":{
+            "en":"Welcome back, our Lord. Moving to a foreign country must have been tiring.<br>Take a rest here, Lord.",
+            "zhHans":"恭迎吾王。搬到另外一个国家想必很累吧。<br>休息一会儿吧。"
+        },
+        "revert":false
+    },
+    "mp3":{
+        "con":{
+            "en":"Probably the most popular music file type.",
+            "zhHans":"想必是最常见的音乐文件类型了吧。"
+        },
+        "revert":false
+    },
+    "rouxls":{
+        "con":{
+            "en":"GOD<br>DAMMIT",
+            "zhHans":"我<br>操"
+        },
+        "revert":false
+    },
+    "rouxlskaard":{
+        "redirect":"rouxls"
+    },
+    "kaard":{
+        "redirect":"rouxls"
+    },
+    "github":{
+        "con":{
+            "en":"Wait, I'm now famous on GitHub?",
+            "zhHans":"等等所以我在GitHub上火了？"
+        },
+        "revert":false
+    },
+    "lancer":{
+        "con":{
+            "en":"THE POINTY-HEADED WILL SAY \"TOOTHPASTE,\" AND THEN \"BOY.\"",
+            "zhHans":"\"THE POINTY-HEADED WILL SAY 'TOOTHPASTE,' AND THEN 'BOY.'\"<br>——《三角符文》第4章的预言之一"
+        },
+        "revert":false
+    },
+    "deltarune":{
+        "con":{
+            "en":"Imagine the world where the prophecy is always true.<br>...Or as it may seem.",
+            "zhHans":"想象这么一个世界，其中的预言全部准确……<br>……或者，也许只是看上去那样罢了。"
+        },
+        "revert":false
+    },
+    "undertale":{
+        "con":{
+            "en":"Where the so-called \"Sexiest Man\" resides.<br>That title is... sure cringy for Sans.",
+            "zhHans":"有时候我很愁UT圈的现状。这个时代小鬼也太多了。"
         },
         "revert":false
     }
