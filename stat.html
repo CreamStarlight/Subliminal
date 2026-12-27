@@ -154,6 +154,9 @@
             const data=secretNames[name];
             const tip=document.getElementById('tip');
             tip.innerHTML=data.con[la];
+            if(data.setData){
+                localStorage.setItem(data.setData.index,data.setData.value);
+            }
             if(data.revert){
                 tip.innerHTML+="<br><span style='color:red'>"+keytable.names.rejected[la]+"</span>";
                 return false;

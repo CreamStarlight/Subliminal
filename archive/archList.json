@@ -26,5 +26,13 @@
         "filename":"sword",
         "category":"literature",
         "label":["edited"]
+    },
+    {
+        "name":"The Crow and the Mirror",
+        "author":"???",
+        "filename":"mirror",
+        "category":"story",
+        "label":[],
+        "require":"archives.unlock.iris"
     }
 ]

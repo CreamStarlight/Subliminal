@@ -167,6 +167,16 @@ var categoryDisp={
             zhHans:'文学'
         }
     },
+    story:{
+        func:function(c){
+            if(c=="story")return true;
+            return false;
+        },
+        lang:{
+            en:'Story',
+            zhHans:'故事'
+        }
+    },
     debug:{
         func:function(c){
             if(c=="debug")return true;
@@ -251,6 +261,9 @@ function createTabs(){
         return;
     }
     archiveData.forEach(e => {
+        if(e.require){
+            if(localStorage.getItem(e.require)!="enabled") return;
+        }
         const itemName=e.name;
         const itemAuth=e.author;
         const itemFile=e.filename;
@@ -287,6 +300,7 @@ function buildFilter(){
             var i=0;
             archiveData.forEach(e=>{
                 const itemInstance=document.getElementById("item_"+e.filename);
+                if(itemInstance===null || itemInstance===undefined)return;
                 const itemCategory=e.category;
                 if(categoryDisp[category].func(itemCategory)){
                     itemInstance.style.display="block";

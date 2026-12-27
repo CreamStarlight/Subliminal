@@ -440,6 +440,17 @@
         },
         "revert": false
     },
+    "iris":{
+        "con":{
+            "en":"Something has been unlocked...",
+            "zhHans":"有什么东西被解锁了……"
+        },
+        "revert":false,
+        "setData":{
+            "index":"archives.unlock.iris",
+            "value":"enabled"
+        }
+    },
     "thekaizoknight": {
         "redirect":"kaizoknight"
     },

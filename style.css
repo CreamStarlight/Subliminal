@@ -135,6 +135,7 @@ strong {
     overflow: auto;
     border-bottom: 2px solid white;
     z-index: 99;
+    align-items: center;
 }
 
 div.container{
@@ -215,7 +216,7 @@ div.pagehidden{
     filter: brightness(50%);
 }
 
-.inaccessible-b{
+.inaccessible-β{
     filter: brightness(50%) grayscale(100%);
 }
 

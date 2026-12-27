@@ -57,14 +57,34 @@
               "state": {
                 "file": "sword.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "sword"
             }
+          },
+          {
+            "id": "6a78f01ce0b59733",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "mirror.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "mirror"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -231,10 +251,11 @@
       "bases:新建数据库": false
     }
   },
-  "active": "6e8c962a99ff0edd",
+  "active": "6a78f01ce0b59733",
   "lastOpenFiles": [
-    "dreaming.md",
     "sword.md",
+    "mirror.md",
+    "dreaming.md",
     "未命名",
     "helloworld.md",
     "test.md"
