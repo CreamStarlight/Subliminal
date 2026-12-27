@@ -51,9 +51,9 @@
                 <div style="width: 300px;" id="option_naughtiness">Informality</div>
                 <div style="width: 200px; text-align: right;" id="value_naughtiness">Off</div>
             </div>
-            <div style="display: flex; flex-direction: row; margin: 8px 0px;" class="inaccessible">
-                <div style="width: 300px;" id="option_banner">Banner Theme</div>
-                <div style="width: 200px; text-align: right;" id="value_banner">The Fountain</div>
+            <div style="display: flex; flex-direction: row; margin: 8px 0px;" class="interact">
+                <div style="width: 200px;" id="option_banner">Banner Theme</div>
+                <div style="width: 300px; text-align: right;" id="value_banner">The Fountain</div>
             </div>
             <div style="display: flex; flex-direction: row; margin: 8px 0px;" class="interact">
                 <div style="width: 300px;" id="option_credits">Credits</div>
@@ -431,15 +431,18 @@
                 [4]:{
                     en:{
                         [1]:"The Fountain",
-                        [2]:"???"
+                        [2]:"Riversi's Snow Fortress",
+                        [3]:"Facing Off the Huge...?"
                     },
                     zhHans:{
                         [1]:"黑暗喷泉",
-                        [2]:"???"
+                        [2]:"里弗西的雪堡",
+                        [3]:"面对巨人……？"
                     }
                 }
             }
         }
+        const bannerAmount=3;
         function getSettings(){
             for (let setting in optionTable) {
                 const v=localStorage.getItem(setting);
@@ -531,6 +534,12 @@
             transFlush();
             
         }
+        function shiftBG(){
+            optionTable.banner%=bannerAmount;
+            optionTable.banner+=1;
+            localStorage.setItem("banner",optionTable.banner);
+            transFlush();
+        }
         getSettings();
         document.getElementById('value_language').addEventListener('click',changeLang);
         document.getElementById('option_language').addEventListener('click',changeLang);
@@ -543,6 +552,8 @@
         document.getElementById('option_titlelang').addEventListener('click',changeTitle);
         document.getElementById('value_reset').addEventListener('click',nukeit);
         document.getElementById('option_reset').addEventListener('click',nukeit);
+        document.getElementById('value_banner').addEventListener('click',shiftBG);
+        document.getElementById('option_banner').addEventListener('click',shiftBG);
         langValidation();
         transFlush();
     </script>

@@ -21,7 +21,7 @@
         <span id="pageTitle" inert><img src="img/starrystopicon.png" height="30"/> &times; <img id="logoEN" src="img/subliminallogo.png" height="24"><img id="logoCN" src="img/subliminalCHlogo.png" height="24" style="display: none;"></span>
     </div>
 
-    <div class="main autoshrink" style="background-image: url('img/fountain.png'); background-repeat: no-repeat; background-position: center; background-size:cover;">
+    <div class="main autoshrink" style="background-image: url('img/index-bg/fountain.png'); background-repeat: no-repeat; background-position: center; background-size:cover;" id="bg-replace">
         <div class="centered floater" id="float" inert>
             <img src="img/subliminalHD.png" class="autoshrink" />
             <p class="outlined" id="sign">C H A P T E R&emsp;1</p>
@@ -80,6 +80,11 @@
         <div class="textbox-short interact" id="arcb">档案馆</div>
     </div>
     <script>
+        const bannerData={
+            1:'img/index-bg/fountain.png',
+            2:'img/index-bg/snowfortress.png',
+            3:'img/index-bg/aspenate.png'
+        }
         document.getElementById('ovv').addEventListener("click", function(){
             window.location.replace("overview.html");
         })
@@ -111,6 +116,10 @@
         document.getElementById('arcb').addEventListener("click", function(){
             window.location.replace("archives.html");
         })
+        var bannerChoice=Number(localStorage.getItem("banner"));
+        console.log(bannerChoice);
+        if(isNaN(bannerChoice))bannerChoice=1;
+        document.getElementById('bg-replace').style.backgroundImage="url('"+bannerData[bannerChoice]+"')";
     </script>
 </body>
 </html>
