@@ -27,7 +27,7 @@
     </div>
     <div class="main centered" id="menuCN" style="display: none;">
         <img src="img/forgotten_tree.gif" id="forgotten2"/>
-        <p>这里什么也没有。</p>
+        <p>这里空空如也。</p>
         <p>那棵树，和树下的人，除外。</p>
     </div>
     <script>
@@ -44,10 +44,10 @@
             var yourname=localStorage.getItem('name');
             if(yourname=='' || yourname==null || yourname==undefined){
                 c.innerHTML=c.innerHTML+'<p>You got the Egg.</p>'
-                cc.innerHTML=cc.innerHTML+'<p>你得到了蛋。</p>'
+                cc.innerHTML=cc.innerHTML+'<p>你获得了蛋。</p>'
             }else{
                 c.innerHTML=c.innerHTML+'<p>'+yourname+' got the Egg.</p>'
-                cc.innerHTML=cc.innerHTML+'<p>'+yourname+'得到了蛋。</p>'
+                cc.innerHTML=cc.innerHTML+'<p>'+yourname+'获得了蛋。</p>'
             }
             
         }
