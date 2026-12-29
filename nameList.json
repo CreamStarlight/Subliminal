@@ -822,8 +822,8 @@
     },
     "unsupportedfiletype":{
         "con":{
-            "en":"Welcome back, our Lord. Moving to a foreign country must have been tiring.<br>Take a rest here, Lord.",
-            "zhHans":"恭迎吾王。搬到另外一个国家想必很累吧。<br>休息一会儿吧。"
+            "en":"Welcome back, our Lord.<br>Take a rest here.<br>must've been hard moving to another country AND dealing with your hacked account.",
+            "zhHans":"恭迎吾王。<br>休息一会儿吧。<br>搬到另一个国家同时还要处理自己被盗的账号，需要不少精力。"
         },
         "revert":false
     },
@@ -872,6 +872,61 @@
         "con":{
             "en":"Where the so-called \"Sexiest Man\" resides.<br>That title is... sure cringy for Sans.",
             "zhHans":"有时候我很愁UT圈的现状。这个时代小鬼也太多了。"
+        },
+        "revert":false
+    },
+    "t+pazolite":{
+        "con":{
+            "en":"Fight me or die (from <i>T+ VS SHARK</i>)",
+            "zhHans":"X X XXX（取材于《Xterfusion》）"
+        },
+        "revert":false
+    },
+    "sodium":{
+        "con":{
+            "en":"Best paired with Lithium.",
+            "zhHans":"最好跟锂一起食用。"
+        },
+        "revert":false
+    },
+    "glub":{
+        "con":{
+            "en":"glub",
+            "zhHans":"glub"
+        },
+        "revert":false
+    },
+    "fingerbreak":{
+        "con":{
+            "en":"The Fingerbreak Will Come Right Now.",
+            "zhHans":"指节爆裂，即刻到来。"
+        },
+        "revert":false
+    },
+    "friend":{
+        "con":{
+            "en":"...",
+            "zhHans":"..."
+        },
+        "revert":true,
+        "triggers":"it_laughs"
+    },
+    "imagefriend":{
+        "redirect":"friend"
+    },
+    "objectfriend":{
+        "redirect":"friend"
+    },
+    "friendinsideme":{
+        "redirect":"friend"
+    },
+    "objfriend":{
+        "redirect":"friend"
+    },
+    "steelcoil":{
+        "con":{
+            "en":"The most realistic dual vector foil ever existed.",
+            "zhHans":"民 用 二 向 箔"
         },
         "revert":false
     }

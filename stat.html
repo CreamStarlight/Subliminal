@@ -133,6 +133,20 @@
             }
         }
         var secretNames={} //the dict has 800+ lines. I'm not going to bother integrating it into the website.
+        var eeTrigger={
+            it_laughs:function(){
+                let audio=new Audio("snd/ITS_LAUGH.ogg");
+                audio.addEventListener('canplaythrough', (event) => {
+                    audio.play();
+                });
+                audio.addEventListener('ended', ()=>{
+                    if(audio.parentNode){
+                        audio.parentNode.removeChild(audio);
+                    }
+                    audio=null;
+                });
+            }
+        }
         /**
          * @param {string} name
          * Because name is a string, y'get it?
@@ -156,6 +170,9 @@
             tip.innerHTML=data.con[la];
             if(data.setData){
                 localStorage.setItem(data.setData.index,data.setData.value);
+            }
+            if(data.triggers){
+                eeTrigger[data.triggers]();
             }
             if(data.revert){
                 tip.innerHTML+="<br><span style='color:red'>"+keytable.names.rejected[la]+"</span>";

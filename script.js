@@ -30,7 +30,7 @@ function dataChecker(){
 
 var optionTable={
     language:'en',
-    naughtiness:false,
+    informality:false,
     animReduce:false,
     fallback:false,
 	titleLang:false,
